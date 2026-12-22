@@ -10,6 +10,7 @@ import type { HLJSApi } from 'highlight.js';
 
 import { getHljsLanguages, getHljsPath } from '../../common/constants.js';
 import { registerClass } from '../../common/gjs.js';
+import type { SignalMethods } from '../../common/gjs.js';
 import { Icon } from '../../common/icons.js';
 import { downloadHljsLanguage } from './dependencies.js';
 
@@ -127,15 +128,19 @@ class LanguageFilter extends Gtk.Filter {
 
 Gio._promisify(Gio.File.prototype, 'delete_async');
 
+const LanguageWidgetSignals = {
+	changed: {},
+} as const;
+
 @registerClass({
 	Properties: {
 		installed: GObject.ParamSpec.boolean('installed', null, null, GObject.ParamFlags.READABLE, false),
 	},
-	Signals: {
-		changed: {},
-	},
+	Signals: LanguageWidgetSignals,
 })
 class LanguageWidget extends Gtk.ListBox {
+	declare connect: SignalMethods<this, typeof LanguageWidgetSignals, Gtk.ListBox>['connect'];
+	declare emit: SignalMethods<this, typeof LanguageWidgetSignals, Gtk.ListBox>['emit'];
 	private _busy: boolean = false;
 
 	private readonly _check: Gtk.Image;

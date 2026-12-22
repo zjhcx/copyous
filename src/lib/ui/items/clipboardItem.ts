@@ -5,6 +5,7 @@ import St from 'gi://St';
 import type CopyousExtension from '../../../extension.js';
 import { ActiveState } from '../../common/constants.js';
 import { flagsParamSpec, registerClass } from '../../common/gjs.js';
+import type { SignalMethods } from '../../common/gjs.js';
 import { Icon } from '../../common/icons.js';
 import { MiddleClickAction } from '../../common/settings.js';
 import { ClipboardEntry } from '../../database/database.js';
@@ -14,21 +15,25 @@ import { HoleEffect } from '../effects/holeEffect.js';
 import { SearchQuery } from '../searchEntry.js';
 import { ClipboardItemHeader } from './clipboardItemHeader.js';
 
+const ClipboardItemSignals = {
+	'activate': {},
+	'activate-shift': {},
+	'activate-ctrl': {},
+	'activate-action': { param_types: [GObject.TYPE_STRING] },
+	'edit': {},
+	'open-menu': { param_types: [GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT] },
+} as const;
+
 @registerClass({
 	Properties: {
 		entry: GObject.ParamSpec.object('entry', null, null, GObject.ParamFlags.READABLE, ClipboardEntry),
 		active: flagsParamSpec('active', GObject.ParamFlags.READABLE, ActiveState, ActiveState.None),
 	},
-	Signals: {
-		'activate': {},
-		'activate-shift': {},
-		'activate-ctrl': {},
-		'activate-action': { param_types: [GObject.TYPE_STRING] },
-		'edit': {},
-		'open-menu': { param_types: [GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT] },
-	},
+	Signals: ClipboardItemSignals,
 })
 export class ClipboardItem extends St.Button {
+	declare connect: SignalMethods<this, typeof ClipboardItemSignals, St.Button>['connect'];
+	declare emit: SignalMethods<this, typeof ClipboardItemSignals, St.Button>['emit'];
 	private _protectPinned: boolean = true;
 	private _protectTagged: boolean = true;
 	private _middleClickAction: MiddleClickAction = MiddleClickAction.None;

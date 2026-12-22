@@ -21,11 +21,11 @@ export type SignalSignatures<Signals extends SignalDefinitions> = {
 /**
  * Signal methods for a class registered with {@link registerClass}.
  */
-export type SignalMethods<Emitter, Signals extends SignalDefinitions> = GObject.SignalMethods<
+export type SignalMethods<
 	Emitter,
-	SignalSignatures<Signals>
-> &
-	Pick<GObject.Object, 'connect' | 'connect_after' | 'emit'>;
+	Signals extends SignalDefinitions,
+	Super extends Pick<GObject.Object, 'connect' | 'connect_after' | 'emit'> = GObject.Object,
+> = GObject.SignalMethods<Emitter, SignalSignatures<Signals>> & Pick<Super, 'connect' | 'connect_after' | 'emit'>;
 
 /**
  * GObject.registerClass wrapper for use with decorators

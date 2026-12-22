@@ -17,6 +17,7 @@ import {
 	getHljsPath,
 } from '../../common/constants.js';
 import { registerClass } from '../../common/gjs.js';
+import type { SignalMethods } from '../../common/gjs.js';
 import { Icon } from '../../common/icons.js';
 import { CopyousSettings } from '../../common/settings.js';
 
@@ -323,17 +324,21 @@ export async function downloadHljsLanguage(
 	return false;
 }
 
+const DependenciesWarningButtonSignals = {
+	'hljs-installed': {},
+} as const;
+
 @registerClass({
 	Properties: {
 		libgda: GObject.ParamSpec.boolean('libgda', null, null, GObject.ParamFlags.READABLE, false),
 		gsound: GObject.ParamSpec.boolean('gsound', null, null, GObject.ParamFlags.READABLE, false),
 		hljs: GObject.ParamSpec.boolean('hljs', null, null, GObject.ParamFlags.READABLE, false),
 	},
-	Signals: {
-		'hljs-installed': {},
-	},
+	Signals: DependenciesWarningButtonSignals,
 })
 export class DependenciesWarningButton extends Gtk.MenuButton {
+	declare connect: SignalMethods<this, typeof DependenciesWarningButtonSignals, Gtk.MenuButton>['connect'];
+	declare emit: SignalMethods<this, typeof DependenciesWarningButtonSignals, Gtk.MenuButton>['emit'];
 	private _libgda: boolean = false;
 	private _gsound: boolean = false;
 	private _hljs: boolean = false;

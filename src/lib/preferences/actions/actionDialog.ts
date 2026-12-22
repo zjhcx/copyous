@@ -161,7 +161,8 @@ class SelectTypesRow extends Adw.ActionRow {
 
 		const list = new Gtk.ListBox();
 		scrolledWindow.child = list;
-		list.connect('row-activated', (_list, row: TypeRow) => {
+		list.connect('row-activated', (_list, row) => {
+			if (!(row instanceof TypeRow)) return;
 			if (row.toggle()) {
 				this._types.push(row.type);
 			} else {

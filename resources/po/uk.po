@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Copyous\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 13:53+0000\n"
+"POT-Creation-Date: 2026-12-22 10:07+0000\n"
 "PO-Revision-Date: 2026-09-25 12:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: Ukrainian\n"
@@ -42,27 +42,27 @@ msgid "Convert"
 msgstr "Перетворити"
 
 #: src/lib/common/actions.ts:229
-#: src/lib/preferences/actions/actionDialog.ts:533
+#: src/lib/preferences/actions/actionDialog.ts:534
 msgid "Rgb"
 msgstr "Rgb"
 
 #: src/lib/common/actions.ts:230
-#: src/lib/preferences/actions/actionDialog.ts:534
+#: src/lib/preferences/actions/actionDialog.ts:535
 msgid "Hex"
 msgstr "Hex"
 
 #: src/lib/common/actions.ts:231
-#: src/lib/preferences/actions/actionDialog.ts:535
+#: src/lib/preferences/actions/actionDialog.ts:536
 msgid "Hsl"
 msgstr "Hsl"
 
 #: src/lib/common/actions.ts:238
-#: src/lib/preferences/actions/actionDialog.ts:542
+#: src/lib/preferences/actions/actionDialog.ts:543
 msgid "Oklch"
 msgstr "Oklch"
 
 #: src/lib/common/actions.ts:244
-#: src/lib/preferences/actions/actionDialog.ts:257
+#: src/lib/preferences/actions/actionDialog.ts:258
 msgid "QR Code"
 msgstr "QR-код"
 
@@ -125,8 +125,8 @@ msgstr "Скопійовано колір"
 #: src/lib/preferences/general/feedbackSettings.ts:259
 #: src/lib/preferences/general/feedbackSettings.ts:308
 #: src/lib/preferences/shortcuts/itemShortcuts.ts:39
-#: src/lib/ui/components/editDialog.ts:220
-#: src/lib/ui/components/editDialog.ts:247
+#: src/lib/ui/components/editDialog.ts:221
+#: src/lib/ui/components/editDialog.ts:248
 msgid "None"
 msgstr "Немає"
 
@@ -137,60 +137,60 @@ msgid "Default Actions"
 msgstr "Типові дії"
 
 #: src/lib/preferences/actions/actionDefaults.ts:132
-#: src/lib/preferences/actions/actionDialog.ts:175
-#: src/lib/preferences/actions/actionDialog.ts:364
+#: src/lib/preferences/actions/actionDialog.ts:176
+#: src/lib/preferences/actions/actionDialog.ts:365
 #: src/lib/preferences/customization/items/fileItemCustomization.ts:69
 #: src/lib/ui/items/textItem.ts:24
 msgid "Text"
 msgstr "Текст"
 
 #: src/lib/preferences/actions/actionDefaults.ts:136
-#: src/lib/preferences/actions/actionDialog.ts:176
-#: src/lib/preferences/actions/actionDialog.ts:367
+#: src/lib/preferences/actions/actionDialog.ts:177
+#: src/lib/preferences/actions/actionDialog.ts:368
 #: src/lib/ui/items/codeItem.ts:23
 msgid "Code"
 msgstr "Код"
 
 #: src/lib/preferences/actions/actionDefaults.ts:140
-#: src/lib/preferences/actions/actionDialog.ts:177
-#: src/lib/preferences/actions/actionDialog.ts:370
+#: src/lib/preferences/actions/actionDialog.ts:178
+#: src/lib/preferences/actions/actionDialog.ts:371
 #: src/lib/preferences/customization/items/fileItemCustomization.ts:79
 #: src/lib/ui/items/imageItem.ts:38
 msgid "Image"
 msgstr "Зображення"
 
 #: src/lib/preferences/actions/actionDefaults.ts:144
-#: src/lib/preferences/actions/actionDialog.ts:178
-#: src/lib/preferences/actions/actionDialog.ts:373
+#: src/lib/preferences/actions/actionDialog.ts:179
+#: src/lib/preferences/actions/actionDialog.ts:374
 #: src/lib/ui/items/fileItem.ts:52
 msgid "File"
 msgstr "Файл"
 
 #: src/lib/preferences/actions/actionDefaults.ts:148
-#: src/lib/preferences/actions/actionDialog.ts:179
-#: src/lib/preferences/actions/actionDialog.ts:376
+#: src/lib/preferences/actions/actionDialog.ts:180
+#: src/lib/preferences/actions/actionDialog.ts:377
 #: src/lib/ui/items/filesItem.ts:140
 msgid "Files"
 msgstr "Файли"
 
 #: src/lib/preferences/actions/actionDefaults.ts:152
-#: src/lib/preferences/actions/actionDialog.ts:180
-#: src/lib/preferences/actions/actionDialog.ts:379
+#: src/lib/preferences/actions/actionDialog.ts:181
+#: src/lib/preferences/actions/actionDialog.ts:380
 #: src/lib/preferences/customization/items/linkItemCustomization.ts:45
 #: src/lib/ui/items/linkItem.ts:308
 msgid "Link"
 msgstr "Посилання"
 
 #: src/lib/preferences/actions/actionDefaults.ts:158
-#: src/lib/preferences/actions/actionDialog.ts:181
-#: src/lib/preferences/actions/actionDialog.ts:382
+#: src/lib/preferences/actions/actionDialog.ts:182
+#: src/lib/preferences/actions/actionDialog.ts:383
 msgid "Character"
 msgstr "Символ"
 
 #: src/lib/preferences/actions/actionDefaults.ts:165
-#: src/lib/preferences/actions/actionDialog.ts:182
-#: src/lib/preferences/actions/actionDialog.ts:257
-#: src/lib/preferences/actions/actionDialog.ts:385
+#: src/lib/preferences/actions/actionDialog.ts:183
+#: src/lib/preferences/actions/actionDialog.ts:258
+#: src/lib/preferences/actions/actionDialog.ts:386
 #: src/lib/ui/items/colorItem.ts:71
 msgid "Color"
 msgstr "Колір"
@@ -207,29 +207,29 @@ msgstr "Типи"
 msgid "Select which types are allowed"
 msgstr "Виберіть, які типи дозволено"
 
-#: src/lib/preferences/actions/actionDialog.ts:234
+#: src/lib/preferences/actions/actionDialog.ts:235
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:34
-#: src/lib/preferences/actions/actionsGroup.ts:33
+#: src/lib/preferences/actions/actionsGroup.ts:34
 #: src/lib/preferences/actions/actionsPage.ts:21
 #: src/lib/preferences/actions/actionsPage.ts:34
 #: src/lib/preferences/customization/items/exclusions.ts:90
-#: src/lib/preferences/dependencies/dependencies.ts:224
-#: src/lib/preferences/general/appExclusionSettings.ts:171
-#: src/lib/preferences/shortcuts/shortcutRow.ts:131
-#: src/lib/ui/components/editDialog.ts:309 src/lib/ui/indicator.ts:47
+#: src/lib/preferences/dependencies/dependencies.ts:225
+#: src/lib/preferences/general/appExclusionSettings.ts:176
+#: src/lib/preferences/shortcuts/shortcutRow.ts:136
+#: src/lib/ui/components/editDialog.ts:310 src/lib/ui/indicator.ts:53
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: src/lib/preferences/actions/actionDialog.ts:256
+#: src/lib/preferences/actions/actionDialog.ts:257
 msgid "Kind"
 msgstr "Вид"
 
-#: src/lib/preferences/actions/actionDialog.ts:257
-#: src/lib/preferences/actions/actionDialog.ts:401
+#: src/lib/preferences/actions/actionDialog.ts:258
+#: src/lib/preferences/actions/actionDialog.ts:402
 msgid "Command"
 msgstr "Команда"
 
-#: src/lib/preferences/actions/actionDialog.ts:347
+#: src/lib/preferences/actions/actionDialog.ts:348
 msgid ""
 "The regular expression does not use any flags for matching. Leaving this "
 "empty will match everything."
@@ -237,19 +237,19 @@ msgstr ""
 "Регулярний вираз не використовує прапорців для зіставлення. Якщо залишити це "
 "поле порожнім, зіставлятиметься будь-що."
 
-#: src/lib/preferences/actions/actionDialog.ts:361
+#: src/lib/preferences/actions/actionDialog.ts:362
 msgid "Type"
 msgstr "Тип"
 
-#: src/lib/preferences/actions/actionDialog.ts:362
+#: src/lib/preferences/actions/actionDialog.ts:363
 msgid "Example"
 msgstr "Приклад"
 
-#: src/lib/preferences/actions/actionDialog.ts:393
+#: src/lib/preferences/actions/actionDialog.ts:394
 msgid "Regular Expression"
 msgstr "Регулярний вираз"
 
-#: src/lib/preferences/actions/actionDialog.ts:406
+#: src/lib/preferences/actions/actionDialog.ts:407
 msgid ""
 "Clipboard content will be provided via stdin. Capture groups of the regular "
 "expression will be passed as positional parameters $1, $2, $3, ..."
@@ -257,108 +257,108 @@ msgstr ""
 "Вміст буфера обміну буде передано через stdin. Захоплені групи регулярного "
 "виразу буде передано як позиційні параметри $1, $2, $3, ..."
 
-#: src/lib/preferences/actions/actionDialog.ts:441
-#: src/lib/preferences/actions/actionDialog.ts:523
-#: src/lib/preferences/actions/actionDialog.ts:611
+#: src/lib/preferences/actions/actionDialog.ts:442
+#: src/lib/preferences/actions/actionDialog.ts:524
+#: src/lib/preferences/actions/actionDialog.ts:612
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:47
 msgid "Name"
 msgstr "Назва"
 
-#: src/lib/preferences/actions/actionDialog.ts:459
-#: src/lib/preferences/actions/actionDialog.ts:550
+#: src/lib/preferences/actions/actionDialog.ts:460
+#: src/lib/preferences/actions/actionDialog.ts:551
 msgid "Output"
 msgstr "Вивід"
 
-#: src/lib/preferences/actions/actionDialog.ts:460
-#: src/lib/preferences/actions/actionDialog.ts:551
+#: src/lib/preferences/actions/actionDialog.ts:461
+#: src/lib/preferences/actions/actionDialog.ts:552
 msgid "Select how to handle the output"
 msgstr "Виберіть, як обробляти вивід"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
-#: src/lib/preferences/actions/actionDialog.ts:552
+#: src/lib/preferences/actions/actionDialog.ts:462
+#: src/lib/preferences/actions/actionDialog.ts:553
 #: src/lib/ui/components/qrCodeDialog.ts:154
 msgid "Copy"
 msgstr "Копіювати"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
+#: src/lib/preferences/actions/actionDialog.ts:462
 msgid "Ignore"
 msgstr "Ігнорувати"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
-#: src/lib/preferences/actions/actionDialog.ts:552
+#: src/lib/preferences/actions/actionDialog.ts:462
+#: src/lib/preferences/actions/actionDialog.ts:553
 msgid "Paste"
 msgstr "Вставити"
 
-#: src/lib/preferences/actions/actionDialog.ts:466
-#: src/lib/preferences/actions/actionDialog.ts:557
-#: src/lib/preferences/actions/actionDialog.ts:621
+#: src/lib/preferences/actions/actionDialog.ts:467
+#: src/lib/preferences/actions/actionDialog.ts:558
+#: src/lib/preferences/actions/actionDialog.ts:622
 msgid "Shortcut"
 msgstr "Комбінація клавіш"
 
-#: src/lib/preferences/actions/actionDialog.ts:530
+#: src/lib/preferences/actions/actionDialog.ts:531
 msgid "Color Space"
 msgstr "Колірний простір"
 
-#: src/lib/preferences/actions/actionDialog.ts:531
+#: src/lib/preferences/actions/actionDialog.ts:532
 msgid "Select which color space to convert to"
 msgstr "Виберіть колірний простір для перетворення"
 
-#: src/lib/preferences/actions/actionDialog.ts:536
+#: src/lib/preferences/actions/actionDialog.ts:537
 msgid "Hwb"
 msgstr "Hwb"
 
-#: src/lib/preferences/actions/actionDialog.ts:537
+#: src/lib/preferences/actions/actionDialog.ts:538
 msgid "Linear Rgb"
 msgstr "Лінійний Rgb"
 
-#: src/lib/preferences/actions/actionDialog.ts:538
+#: src/lib/preferences/actions/actionDialog.ts:539
 msgid "Xyz"
 msgstr "Xyz"
 
-#: src/lib/preferences/actions/actionDialog.ts:539
+#: src/lib/preferences/actions/actionDialog.ts:540
 msgid "Lab"
 msgstr "Lab"
 
-#: src/lib/preferences/actions/actionDialog.ts:540
+#: src/lib/preferences/actions/actionDialog.ts:541
 msgid "Lch"
 msgstr "Lch"
 
-#: src/lib/preferences/actions/actionDialog.ts:541
+#: src/lib/preferences/actions/actionDialog.ts:542
 msgid "Oklab"
 msgstr "Oklab"
 
-#: src/lib/preferences/actions/actionDialog.ts:655
+#: src/lib/preferences/actions/actionDialog.ts:656
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:73
-#: src/lib/preferences/actions/actionsGroup.ts:550
+#: src/lib/preferences/actions/actionsGroup.ts:556
 #: src/lib/preferences/customization/items/exclusions.ts:92
-#: src/lib/preferences/general/appExclusionSettings.ts:173
+#: src/lib/preferences/general/appExclusionSettings.ts:178
 msgid "Add"
 msgstr "Додати"
 
-#: src/lib/preferences/actions/actionDialog.ts:655
-#: src/lib/preferences/actions/actionsGroup.ts:100
-#: src/lib/preferences/actions/actionsGroup.ts:568
+#: src/lib/preferences/actions/actionDialog.ts:656
+#: src/lib/preferences/actions/actionsGroup.ts:105
+#: src/lib/preferences/actions/actionsGroup.ts:574
 msgid "Add Action"
 msgstr "Додати дію"
 
-#: src/lib/preferences/actions/actionDialog.ts:662
+#: src/lib/preferences/actions/actionDialog.ts:663
 msgid "Edit Action"
 msgstr "Змінити дію"
 
-#: src/lib/preferences/actions/actionDialog.ts:662
-#: src/lib/ui/components/editDialog.ts:316
+#: src/lib/preferences/actions/actionDialog.ts:663
+#: src/lib/ui/components/editDialog.ts:317
 msgid "Save"
 msgstr "Зберегти"
 
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:73
-#: src/lib/preferences/actions/actionsGroup.ts:569
+#: src/lib/preferences/actions/actionsGroup.ts:575
 msgid "Add Submenu"
 msgstr "Додати підменю"
 
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:80
-#: src/lib/preferences/actions/actionsGroup.ts:125
-#: src/lib/preferences/actions/actionsGroup.ts:423
-#: src/lib/ui/components/clipboardItemMenu.ts:94
+#: src/lib/preferences/actions/actionsGroup.ts:130
+#: src/lib/preferences/actions/actionsGroup.ts:429
+#: src/lib/ui/components/clipboardItemMenu.ts:95
 msgid "Edit"
 msgstr "Змінити"
 
@@ -366,30 +366,30 @@ msgstr "Змінити"
 msgid "Edit Submenu"
 msgstr "Змінити підменю"
 
-#: src/lib/preferences/actions/actionsGroup.ts:34
-#: src/lib/preferences/actions/actionsGroup.ts:126
-#: src/lib/preferences/actions/actionsGroup.ts:424
+#: src/lib/preferences/actions/actionsGroup.ts:35
+#: src/lib/preferences/actions/actionsGroup.ts:131
+#: src/lib/preferences/actions/actionsGroup.ts:430
 msgid "Delete"
 msgstr "Видалити"
 
-#: src/lib/preferences/actions/actionsGroup.ts:91
-#: src/lib/preferences/actions/actionsGroup.ts:529
+#: src/lib/preferences/actions/actionsGroup.ts:96
+#: src/lib/preferences/actions/actionsGroup.ts:535
 msgid "No Actions"
 msgstr "Немає дій"
 
-#: src/lib/preferences/actions/actionsGroup.ts:180
+#: src/lib/preferences/actions/actionsGroup.ts:185
 msgid "Delete Submenu?"
 msgstr "Видалити підменю?"
 
-#: src/lib/preferences/actions/actionsGroup.ts:181
+#: src/lib/preferences/actions/actionsGroup.ts:186
 msgid "Deleting the submenu will delete all actions in the submenu"
 msgstr "Видалення підменю призведе до видалення всіх дій у ньому"
 
-#: src/lib/preferences/actions/actionsGroup.ts:446
+#: src/lib/preferences/actions/actionsGroup.ts:452
 msgid "Delete Action?"
 msgstr "Видалити дію?"
 
-#: src/lib/preferences/actions/actionsGroup.ts:518
+#: src/lib/preferences/actions/actionsGroup.ts:524
 #: src/lib/preferences/actions/actionsPage.ts:57
 msgid "Actions"
 msgstr "Дії"
@@ -799,7 +799,7 @@ msgstr "Попередній перегляд показано"
 msgid "Preview Hidden"
 msgstr "Попередній перегляд приховано"
 
-#: src/lib/preferences/customization/items/exclusions.ts:291
+#: src/lib/preferences/customization/items/exclusions.ts:293
 msgid "No Exclusion Patterns"
 msgstr "Немає шаблонів виключення"
 
@@ -1128,12 +1128,12 @@ msgstr "Колір пошуку"
 msgid "Set the background color of the search bar"
 msgstr "Задати колір фону рядка пошуку"
 
-#: src/lib/preferences/dependencies/dependencies.ts:153
-#: src/lib/preferences/dependencies/dependencies.ts:440
+#: src/lib/preferences/dependencies/dependencies.ts:154
+#: src/lib/preferences/dependencies/dependencies.ts:445
 msgid "Libgda Not Installed"
 msgstr "Libgda не встановлено"
 
-#: src/lib/preferences/dependencies/dependencies.ts:155
+#: src/lib/preferences/dependencies/dependencies.ts:156
 msgid ""
 "Libgda is required to store clipboard history between sessions. Install "
 "either libgda 5.0 or 6.0 with SQLite support to use this feature. After "
@@ -1144,24 +1144,24 @@ msgstr ""
 "SQLite. Після встановлення libgda потрібно вийти із сеансу або "
 "перезавантажити систему."
 
-#: src/lib/preferences/dependencies/dependencies.ts:159
+#: src/lib/preferences/dependencies/dependencies.ts:160
 msgid "Install Libgda"
 msgstr "Установити Libgda"
 
-#: src/lib/preferences/dependencies/dependencies.ts:172
-#: src/lib/preferences/dependencies/dependencies.ts:442
+#: src/lib/preferences/dependencies/dependencies.ts:173
+#: src/lib/preferences/dependencies/dependencies.ts:447
 msgid "Highlight.js Not Installed"
 msgstr "Highlight.js не встановлено"
 
-#: src/lib/preferences/dependencies/dependencies.ts:173
+#: src/lib/preferences/dependencies/dependencies.ts:174
 msgid "Highlight.js is required to display syntax highlighted code."
 msgstr "Highlight.js потрібен для показу коду з підсвічуванням синтаксису."
 
-#: src/lib/preferences/dependencies/dependencies.ts:177
+#: src/lib/preferences/dependencies/dependencies.ts:178
 msgid "Manual Installation"
 msgstr "Ручне встановлення"
 
-#: src/lib/preferences/dependencies/dependencies.ts:191
+#: src/lib/preferences/dependencies/dependencies.ts:192
 msgid ""
 "You can manually install highlight.js by downloading highlight.min.js from "
 "\"Url\" to \"Install Location\"."
@@ -1169,24 +1169,24 @@ msgstr ""
 "Ви можете встановити highlight.js вручну, завантаживши highlight.min.js з "
 "«Url» до «Місця встановлення»."
 
-#: src/lib/preferences/dependencies/dependencies.ts:208
+#: src/lib/preferences/dependencies/dependencies.ts:209
 msgid "Url"
 msgstr "Url"
 
-#: src/lib/preferences/dependencies/dependencies.ts:217
+#: src/lib/preferences/dependencies/dependencies.ts:218
 msgid "Install Location"
 msgstr "Місце встановлення"
 
-#: src/lib/preferences/dependencies/dependencies.ts:226
+#: src/lib/preferences/dependencies/dependencies.ts:227
 msgid "Install"
 msgstr "Установити"
 
-#: src/lib/preferences/dependencies/dependencies.ts:355
-#: src/lib/preferences/dependencies/dependencies.ts:441
+#: src/lib/preferences/dependencies/dependencies.ts:360
+#: src/lib/preferences/dependencies/dependencies.ts:446
 msgid "GSound Not Installed"
 msgstr "GSound не встановлено"
 
-#: src/lib/preferences/dependencies/dependencies.ts:357
+#: src/lib/preferences/dependencies/dependencies.ts:362
 msgid ""
 "GSound is required to play sound effects. Install GSound to use this "
 "feature. After installing GSound you will need to log out or restart your "
@@ -1196,102 +1196,102 @@ msgstr ""
 "функцією, установіть GSound. Після встановлення GSound потрібно вийти із "
 "сеансу або перезавантажити систему."
 
-#: src/lib/preferences/dependencies/dependencies.ts:360
+#: src/lib/preferences/dependencies/dependencies.ts:365
 msgid "Install GSound"
 msgstr "Установити GSound"
 
-#: src/lib/preferences/dependencies/dependencies.ts:373
+#: src/lib/preferences/dependencies/dependencies.ts:378
 msgid "Starting Highlight.js Download"
 msgstr "Починається завантаження Highlight.js"
 
-#: src/lib/preferences/dependencies/dependencies.ts:393
+#: src/lib/preferences/dependencies/dependencies.ts:398
 msgid "Error Installing Highlight.js"
 msgstr "Помилка встановлення Highlight.js"
 
-#: src/lib/preferences/dependencies/dependencies.ts:393
+#: src/lib/preferences/dependencies/dependencies.ts:398
 msgid "Successfully Installed Highlight.js"
 msgstr "Highlight.js успішно встановлено"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:240
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:245
 #, javascript-format
 msgid "Successfully Installed %s"
 msgstr "%s успішно встановлено"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:241
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:246
 #, javascript-format
 msgid "Error Installing %s"
 msgstr "Помилка встановлення %s"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:261
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:266
 #, javascript-format
 msgid "Successfully Uninstalled %s"
 msgstr "%s успішно видалено"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:262
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:267
 #, javascript-format
 msgid "Error Uninstalling %s"
 msgstr "Помилка видалення %s"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:288
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:385
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:293
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:390
 msgid "Manage Highlight.js"
 msgstr "Керувати Highlight.js"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:300
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:305
 msgid "Languages"
 msgstr "Мови"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:321
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:326
 #: src/lib/preferences/shortcuts/searchShortcuts.ts:51
 msgid "Search"
 msgstr "Пошук"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:378
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:383
 msgid "Dependencies"
 msgstr "Залежності"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:386
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:391
 msgid "Manage the Highlight.js installation"
 msgstr "Керувати встановленням Highlight.js"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:40
+#: src/lib/preferences/general/appExclusionSettings.ts:45
 msgid "Search apps"
 msgstr "Пошук програм"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:75
+#: src/lib/preferences/general/appExclusionSettings.ts:80
 msgid "No Apps Found"
 msgstr "Програм не знайдено"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:167
+#: src/lib/preferences/general/appExclusionSettings.ts:172
 msgid "Add App Exclusion"
 msgstr "Додати виключення програми"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:168
+#: src/lib/preferences/general/appExclusionSettings.ts:173
 msgid "Enter the WM Class of the application you want to exclude:"
 msgstr "Введіть WM Class програми, яку потрібно виключити:"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:182
+#: src/lib/preferences/general/appExclusionSettings.ts:187
 msgid "WM Class"
 msgstr "WM Class"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:258
+#: src/lib/preferences/general/appExclusionSettings.ts:263
 msgid "No Exclusions"
 msgstr "Немає виключень"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:293
-#: src/lib/preferences/general/appExclusionSettings.ts:304
+#: src/lib/preferences/general/appExclusionSettings.ts:298
+#: src/lib/preferences/general/appExclusionSettings.ts:309
 msgid "App Exclusions"
 msgstr "Виключення програм"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:317
+#: src/lib/preferences/general/appExclusionSettings.ts:322
 msgid "Exclusions"
 msgstr "Виключення"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:323
+#: src/lib/preferences/general/appExclusionSettings.ts:328
 msgid "Manage App Exclusions"
 msgstr "Керувати виключеннями програм"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:324
+#: src/lib/preferences/general/appExclusionSettings.ts:329
 msgid "Manage apps that will be excluded from clipboard history"
 msgstr "Керувати програмами, які буде виключено з історії буфера обміну"
 
@@ -1482,23 +1482,23 @@ msgstr "SQLite"
 msgid "JSON"
 msgstr "JSON"
 
-#: src/lib/preferences/general/historySettings.ts:99
+#: src/lib/preferences/general/historySettings.ts:103
 msgid "Database"
 msgstr "База даних"
 
-#: src/lib/preferences/general/historySettings.ts:100
+#: src/lib/preferences/general/historySettings.ts:104
 msgid "Select which database type to use for storing your clipboard"
 msgstr "Виберіть тип бази даних для зберігання вашого буфера обміну"
 
-#: src/lib/preferences/general/historySettings.ts:125
+#: src/lib/preferences/general/historySettings.ts:129
 msgid "Database Location"
 msgstr "Розташування бази даних"
 
-#: src/lib/preferences/general/historySettings.ts:133
+#: src/lib/preferences/general/historySettings.ts:137
 msgid "Clipboard History"
 msgstr "Історія буфера обміну"
 
-#: src/lib/preferences/general/historySettings.ts:135
+#: src/lib/preferences/general/historySettings.ts:139
 msgid ""
 "Choose what to do with your clipboard history when you restart, log out, or "
 "shut down your system"
@@ -1506,33 +1506,33 @@ msgstr ""
 "Виберіть, що робити з історією буфера обміну під час перезавантаження, "
 "виходу із сеансу або вимкнення системи"
 
-#: src/lib/preferences/general/historySettings.ts:137
-#: src/lib/ui/clipboardDialog.ts:131 src/lib/ui/clipboardDialog.ts:239
-#: src/lib/ui/indicator.ts:54
+#: src/lib/preferences/general/historySettings.ts:141
+#: src/lib/ui/clipboardDialog.ts:137 src/lib/ui/clipboardDialog.ts:245
+#: src/lib/ui/indicator.ts:60
 msgid "Clear"
 msgstr "Очистити"
 
-#: src/lib/preferences/general/historySettings.ts:137
+#: src/lib/preferences/general/historySettings.ts:141
 msgid "Keep All"
 msgstr "Зберегти все"
 
-#: src/lib/preferences/general/historySettings.ts:137
+#: src/lib/preferences/general/historySettings.ts:141
 msgid "Keep Pinned/Tagged"
 msgstr "Зберегти закріплені/позначені"
 
-#: src/lib/preferences/general/historySettings.ts:143
+#: src/lib/preferences/general/historySettings.ts:147
 msgid "History Length"
 msgstr "Довжина історії"
 
-#: src/lib/preferences/general/historySettings.ts:144
+#: src/lib/preferences/general/historySettings.ts:148
 msgid "Select how many items to keep in the clipboard history"
 msgstr "Виберіть, скільки елементів зберігати в історії буфера обміну"
 
-#: src/lib/preferences/general/historySettings.ts:150
+#: src/lib/preferences/general/historySettings.ts:154
 msgid "History Time Limit"
 msgstr "Обмеження часу історії"
 
-#: src/lib/preferences/general/historySettings.ts:152
+#: src/lib/preferences/general/historySettings.ts:156
 msgid ""
 "Select how many minutes to keep items in the clipboard history. Set to 0 to "
 "disable the time limit"
@@ -1736,15 +1736,15 @@ msgstr "Циклічно перемикати тип елемента"
 msgid "Cycle Item Tag"
 msgstr "Циклічно перемикати мітку елемента"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:78
+#: src/lib/preferences/shortcuts/shortcutRow.ts:83
 msgid "Set Shortcut"
 msgstr "Задати комбінацію"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:126
+#: src/lib/preferences/shortcuts/shortcutRow.ts:131
 msgid "Disable Shortcut"
 msgstr "Вимкнути комбінацію"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:219
+#: src/lib/preferences/shortcuts/shortcutRow.ts:224
 msgid "Disabled"
 msgstr "Вимкнено"
 
@@ -1795,7 +1795,7 @@ msgstr "Файл відсутній"
 msgid "Error"
 msgstr "Помилка"
 
-#: src/lib/ui/components/editDialog.ts:272
+#: src/lib/ui/components/editDialog.ts:273
 msgid "Edit Clipboard Item"
 msgstr "Змінити елемент буфера обміну"
 
@@ -1803,31 +1803,31 @@ msgstr "Змінити елемент буфера обміну"
 msgid "Close"
 msgstr "Закрити"
 
-#: src/lib/ui/indicator.ts:38
+#: src/lib/ui/indicator.ts:44
 msgid "Clear Clipboard History?"
 msgstr "Очистити історію буфера обміну?"
 
-#: src/lib/ui/indicator.ts:39
+#: src/lib/ui/indicator.ts:45
 msgid "Are you sure you want to clear your clipboard history?"
 msgstr "Ви впевнені, що хочете очистити історію буфера обміну?"
 
-#: src/lib/ui/indicator.ts:43
+#: src/lib/ui/indicator.ts:49
 msgid "Clear Pinned/Tagged Items"
 msgstr "Очистити закріплені/позначені елементи"
 
-#: src/lib/ui/indicator.ts:102
+#: src/lib/ui/indicator.ts:113
 msgid "Incognito Mode"
 msgstr "Режим анонімного перегляду"
 
-#: src/lib/ui/indicator.ts:105
+#: src/lib/ui/indicator.ts:116
 msgid "Clear History"
 msgstr "Очистити історію"
 
-#: src/lib/ui/indicator.ts:106
+#: src/lib/ui/indicator.ts:117
 msgid "Settings"
 msgstr "Налаштування"
 
-#: src/lib/ui/indicator.ts:195
+#: src/lib/ui/indicator.ts:206
 #, javascript-format
 msgid "%d File"
 msgid_plural "%d Files"
@@ -1871,43 +1871,43 @@ msgstr "Буфер обміну порожній"
 msgid "No Items Found"
 msgstr "Елементів не знайдено"
 
-#: src/lib/ui/searchEntry.ts:164
+#: src/lib/ui/searchEntry.ts:165
 msgid "__All"
 msgstr "__Усі"
 
-#: src/lib/ui/searchEntry.ts:168
+#: src/lib/ui/searchEntry.ts:169
 msgid "__Text"
 msgstr "__Текст"
 
-#: src/lib/ui/searchEntry.ts:169
+#: src/lib/ui/searchEntry.ts:170
 msgid "__Code"
 msgstr "__Код"
 
-#: src/lib/ui/searchEntry.ts:170
+#: src/lib/ui/searchEntry.ts:171
 msgid "__Image"
 msgstr "__Зображення"
 
-#: src/lib/ui/searchEntry.ts:171
+#: src/lib/ui/searchEntry.ts:172
 msgid "__File"
 msgstr "__Файл"
 
-#: src/lib/ui/searchEntry.ts:172
+#: src/lib/ui/searchEntry.ts:173
 msgid "File__s"
 msgstr "Файл__и"
 
-#: src/lib/ui/searchEntry.ts:173
+#: src/lib/ui/searchEntry.ts:174
 msgid "__Link"
 msgstr "__Посилання"
 
-#: src/lib/ui/searchEntry.ts:174
+#: src/lib/ui/searchEntry.ts:175
 msgid "C__haracter"
 msgstr "С__имвол"
 
-#: src/lib/ui/searchEntry.ts:175
+#: src/lib/ui/searchEntry.ts:176
 msgid "Colo__r"
 msgstr "Колі__р"
 
-#: src/lib/ui/searchEntry.ts:290
+#: src/lib/ui/searchEntry.ts:295
 msgid "Type to search"
 msgstr "Введіть текст для пошуку"
 

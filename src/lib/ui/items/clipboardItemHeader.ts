@@ -9,6 +9,7 @@ import { formatTimeSpan } from 'resource:///org/gnome/shell/misc/dateUtils.js';
 
 import { ActiveState, Tag } from '../../common/constants.js';
 import { enumParamSpec, flagsParamSpec, registerClass } from '../../common/gjs.js';
+import type { SignalMethods } from '../../common/gjs.js';
 import { Icon, loadIcon } from '../../common/icons.js';
 import { HeaderControlsVisibility } from '../../common/settings.js';
 
@@ -53,6 +54,14 @@ class TimeLabel extends St.Label {
 	}
 }
 
+const ClipboardItemHeaderSignals = {
+	'delete': {},
+	'open-menu': {
+		param_types: [GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT],
+	},
+	'editing-finished': {},
+} as const;
+
 @registerClass({
 	Properties: {
 		'pinned': GObject.ParamSpec.boolean('pinned', null, null, GObject.ParamFlags.READWRITE, false),
@@ -73,15 +82,11 @@ class TimeLabel extends St.Label {
 		'custom-title': GObject.ParamSpec.string('custom-title', null, null, GObject.ParamFlags.READWRITE, ''),
 		'default-title': GObject.ParamSpec.string('default-title', null, null, GObject.ParamFlags.READWRITE, ''),
 	},
-	Signals: {
-		'delete': {},
-		'open-menu': {
-			param_types: [GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT, GObject.TYPE_INT],
-		},
-		'editing-finished': {},
-	},
+	Signals: ClipboardItemHeaderSignals,
 })
 export class ClipboardItemHeader extends St.BoxLayout {
+	declare connect: SignalMethods<this, typeof ClipboardItemHeaderSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ClipboardItemHeaderSignals>['emit'];
 	private _forceDelete: boolean = false;
 	private _protectPinned: boolean = true;
 	private _protectTagged: boolean = true;

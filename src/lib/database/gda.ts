@@ -75,7 +75,7 @@ function open_async(connection: Gda5.Connection | Gda6.Connection): Promise<bool
 
 function add_expr_value(builder: Gda5.SqlBuilder | Gda6.SqlBuilder | SqlBuilder<unknown>, value: unknown) {
 	if (builder.add_expr_value.length === 1) {
-		return (builder as Gda6.SqlBuilder).add_expr_value(value as GObject.Value);
+		return (builder as Gda6.SqlBuilder).add_expr_value(value);
 	} else {
 		return (builder as Gda5.SqlBuilder).add_expr_value(null, value);
 	}
@@ -106,7 +106,7 @@ function async_statement_execute_select<T>(
 			const id = connection.async_statement_execute(
 				statement as Gda5.Statement,
 				null,
-				Gda.StatementModelUsage.RANDOM_ACCESS as Gda5.StatementModelUsage,
+				Gda.StatementModelUsage.RANDOM_ACCESS,
 				null,
 				false,
 			);
@@ -170,7 +170,7 @@ function async_statement_execute_non_select(
 			const id = connection.async_statement_execute(
 				statement as Gda5.Statement,
 				null,
-				Gda.StatementModelUsage.RANDOM_ACCESS as Gda5.StatementModelUsage,
+				Gda.StatementModelUsage.RANDOM_ACCESS,
 				null,
 				true,
 			);

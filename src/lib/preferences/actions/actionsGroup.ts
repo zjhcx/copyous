@@ -16,6 +16,7 @@ import {
 	instanceofCommandAction,
 } from '../../common/actions.js';
 import { JsObjectWrapper, registerClass } from '../../common/gjs.js';
+import type { SignalMethods } from '../../common/gjs.js';
 import { Icon } from '../../common/icons.js';
 import { NestedListBox } from '../utils.js';
 import { AddActionDialog, EditActionDialog, TypesBox } from './actionDialog.js';
@@ -66,12 +67,16 @@ class ActionSubmenuRowBase extends Adw.ExpanderRow {
 	}
 }
 
+const ActionItemSignals = {
+	delete: {},
+} as const;
+
 @registerClass({
-	Signals: {
-		delete: {},
-	},
+	Signals: ActionItemSignals,
 })
 class ActionSubmenuRow extends ActionSubmenuRowBase {
+	declare connect: SignalMethods<this, typeof ActionItemSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ActionItemSignals>['emit'];
 	private readonly _actionsList: NestedListBox;
 	private readonly _addActionButtonList: NestedListBox;
 	private readonly _addActionButton: Adw.ButtonRow;
@@ -265,9 +270,9 @@ class ActionSubmenuRow extends ActionSubmenuRowBase {
 		const dropTarget = Gtk.DropTarget.new(ActionRow.$gtype, Gdk.DragAction.MOVE);
 		this._actionsList.listbox.add_controller(dropTarget);
 
-		dropTarget.connect('drop', (_drop, row: ActionRow, _x, y) => {
+		dropTarget.connect('drop', (_drop, row, _x, y) => {
 			const targetRow = this._actionsList.listbox.get_row_at_y(y);
-			if (!row || !targetRow || row === targetRow) return false;
+			if (!(row instanceof ActionRow) || !targetRow || row === targetRow) return false;
 			let targetIndex = targetRow.get_index();
 			if (row.parent === this._actionsList.listbox && row.get_index() < targetIndex) targetIndex++;
 
@@ -281,8 +286,8 @@ class ActionSubmenuRow extends ActionSubmenuRowBase {
 		const addActionDropTarget = Gtk.DropTarget.new(ActionRow.$gtype, Gdk.DragAction.MOVE);
 		this._addActionButtonList.listbox.add_controller(addActionDropTarget);
 
-		addActionDropTarget.connect('drop', (_drop, row: ActionRow, _x, _y) => {
-			if (!row) return false;
+		addActionDropTarget.connect('drop', (_drop, row, _x, _y) => {
+			if (!(row instanceof ActionRow)) return false;
 
 			this._actionsList.listbox.append(this.createRow(row.action));
 			this.updateActionSubmenu();
@@ -395,11 +400,12 @@ class ActionRowBase extends Adw.PreferencesRow {
 }
 
 @registerClass({
-	Signals: {
-		delete: {},
-	},
+	Signals: ActionItemSignals,
 })
 class ActionRow extends ActionRowBase {
+	declare connect: SignalMethods<this, typeof ActionItemSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ActionItemSignals>['emit'];
+
 	constructor(
 		private window: Adw.PreferencesWindow,
 		action: Action,
@@ -591,19 +597,21 @@ export class ActionsGroup extends Adw.PreferencesGroup {
 				? new ActionSubmenuRow(this.window, action.jsobject)
 				: null!;
 
-		if (row instanceof ActionRow) {
-			row.connect('notify::action', this.updateActions.bind(this));
-		} else {
-			row.connect('notify::action-submenu', this.updateActions.bind(this));
-		}
-
-		row.connect('delete', () => {
+		const onDelete = () => {
 			const [success, index] = this._model.find(action);
 			if (!success) return;
 
 			this._model.splice(index, 1, []);
 			this.updateActions();
-		});
+		};
+
+		if (row instanceof ActionRow) {
+			row.connect('notify::action', this.updateActions.bind(this));
+			row.connect('delete', onDelete);
+		} else {
+			row.connect('notify::action-submenu', this.updateActions.bind(this));
+			row.connect('delete', onDelete);
+		}
 
 		return row;
 	}
@@ -641,9 +649,9 @@ export class ActionsGroup extends Adw.PreferencesGroup {
 		dropTarget.set_gtypes([ActionRow.$gtype, ActionSubmenuRow.$gtype]);
 		this._listbox.add_controller(dropTarget);
 
-		dropTarget.connect('drop', (_drop, row: ActionRow | ActionSubmenuRow, _x, y) => {
+		dropTarget.connect('drop', (_drop, row, _x, y) => {
 			const targetRow = this._listbox.get_row_at_y(y);
-			if (!row || !targetRow) return false;
+			if (!(row instanceof ActionRow || row instanceof ActionSubmenuRow) || !targetRow) return false;
 			let targetIndex = targetRow.get_index();
 			if (row.parent === this._listbox && row.get_index() < targetIndex) targetIndex++;
 

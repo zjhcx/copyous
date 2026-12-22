@@ -11,9 +11,10 @@ import * as PopupMenu from 'resource:///org/gnome/shell/ui/popupMenu.js';
 import type CopyousExtension from '../../extension.js';
 import { ItemType, ItemTypes, Tag, Tags } from '../common/constants.js';
 import { enumParamSpec, registerClass } from '../common/gjs.js';
+import type { SignalMethods } from '../common/gjs.js';
 import { Icon, loadIcon } from '../common/icons.js';
 import { ClipboardEntry } from '../database/database.js';
-import { ButtonMask } from '../misc/compatibility.js';
+import { ButtonMask, closePopupMenu } from '../misc/compatibility.js';
 import { Shortcut } from '../misc/shortcuts.js';
 import { TagsItem } from './components/tagsItem.js';
 
@@ -155,7 +156,7 @@ class ItemPopupMenu extends PopupMenu.PopupMenu<ItemPopupMenuSignals> {
 		// Tags
 		this._tagsItem = new TagsItem();
 		this._tagsItem.connect('tag-changed', () => {
-			this.close(BoxPointer.PopupAnimation.FADE);
+			closePopupMenu(this, BoxPointer.PopupAnimation.FADE);
 			this.emit('tag-changed', this._tagsItem.tag);
 		});
 		this.addMenuItem(this._tagsItem);
@@ -188,7 +189,7 @@ class ItemPopupMenu extends PopupMenu.PopupMenu<ItemPopupMenuSignals> {
 				// Select tag with number
 				if (key === Clutter.KEY_0 || key === Clutter.KEY_KP_0) {
 					this._tagsItem.tag = null;
-					this.close(BoxPointer.PopupAnimation.FADE);
+					closePopupMenu(this, BoxPointer.PopupAnimation.FADE);
 					this.emit('tag-changed', null);
 					return;
 				}
@@ -199,7 +200,7 @@ class ItemPopupMenu extends PopupMenu.PopupMenu<ItemPopupMenuSignals> {
 					let tag = Tags[i] ?? null;
 					tag = this._tagsItem.tag === tag ? null : tag;
 					this._tagsItem.tag = tag;
-					this.close(BoxPointer.PopupAnimation.FADE);
+					closePopupMenu(this, BoxPointer.PopupAnimation.FADE);
 					this.emit('tag-changed', tag);
 					return;
 				}
@@ -258,20 +259,24 @@ class ItemPopupMenu extends PopupMenu.PopupMenu<ItemPopupMenuSignals> {
 	}
 }
 
+const SearchEntrySignals = {
+	search: {
+		param_types: [SearchQuery.$gtype as GObject.GType<SearchQuery>],
+	},
+	activate: {},
+} as const;
+
 @registerClass({
 	Properties: {
 		pinned: GObject.ParamSpec.boolean('pinned', null, null, GObject.ParamFlags.READWRITE, false),
 		tag: GObject.ParamSpec.string('tag', null, null, GObject.ParamFlags.READWRITE, ''),
 		type: GObject.ParamSpec.string('type', null, null, GObject.ParamFlags.READWRITE, ''),
 	},
-	Signals: {
-		search: {
-			param_types: [SearchQuery.$gtype],
-		},
-		activate: {},
-	},
+	Signals: SearchEntrySignals,
 })
 export class SearchEntry extends St.Entry {
+	declare connect: SignalMethods<this, typeof SearchEntrySignals>['connect'];
+	declare emit: SignalMethods<this, typeof SearchEntrySignals>['emit'];
 	private _collator: Intl.Collator | undefined = new Intl.Collator(undefined, { sensitivity: 'base' });
 
 	private _prevSearch: SearchQuery | null = null;

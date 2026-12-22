@@ -72,21 +72,25 @@ export class HistorySettings extends Adw.PreferencesGroup {
 		model.append(new DatabaseBackendItem(_('JSON')));
 
 		const factory = new Gtk.SignalListItemFactory();
-		factory.connect('setup', (_factory, listItem: Gtk.ListItem) => (listItem.child = new Gtk.Label()));
-		factory.connect(
-			'bind',
-			(_factory, listItem: Gtk.ListItem) =>
-				((listItem.child as Gtk.Label).label = listItem.get_item<DatabaseBackendItem>().primary),
-		);
+		factory.connect('setup', (_factory, obj) => {
+			const listItem = obj as Gtk.ListItem;
+			listItem.child = new Gtk.Label();
+		});
+		factory.connect('bind', (_factory, obj) => {
+			const listItem = obj as Gtk.ListItem;
+			(listItem.child as Gtk.Label).label = listItem.get_item<DatabaseBackendItem>().primary;
+		});
 
 		const listFactory = new Gtk.SignalListItemFactory();
-		listFactory.connect('setup', (_factory, listItem: Gtk.ListItem) => {
+		listFactory.connect('setup', (_factory, obj) => {
+			const listItem = obj as Gtk.ListItem;
 			const box = new Gtk.Box({ spacing: 6 });
 			box.append(new Gtk.Label());
 			box.append(new Gtk.Label({ css_classes: ['dim-label'] }));
 			listItem.child = box;
 		});
-		listFactory.connect('bind', (_factory, listItem: Gtk.ListItem) => {
+		listFactory.connect('bind', (_factory, obj) => {
+			const listItem = obj as Gtk.ListItem;
 			const item = listItem.get_item<DatabaseBackendItem>();
 			const box = listItem.child as Gtk.Box;
 			const primaryLabel = box.get_first_child()! as Gtk.Label;

@@ -10,19 +10,24 @@ import { gettext as _ } from 'resource:///org/gnome/Shell/Extensions/js/extensio
 
 import Preferences from '../../../prefs.js';
 import { registerClass } from '../../common/gjs.js';
+import type { SignalMethods } from '../../common/gjs.js';
 import { Icon } from '../../common/icons.js';
 import { CopyousSettings } from '../../common/settings.js';
 
 Gio._promisify(Adw.AlertDialog.prototype, 'choose');
 
-@registerClass({
-	Signals: {
-		activate: {
-			param_types: [Gio.AppInfo.$gtype],
-		},
+const AppSelectionPopoverSignals = {
+	activate: {
+		param_types: [GioUnix.DesktopAppInfo.$gtype],
 	},
+} as const;
+
+@registerClass({
+	Signals: AppSelectionPopoverSignals,
 })
 class AppSelectionPopover extends Gtk.Popover {
+	declare connect: SignalMethods<this, typeof AppSelectionPopoverSignals>['connect'];
+	declare emit: SignalMethods<this, typeof AppSelectionPopoverSignals>['emit'];
 	private readonly _searchEntry: Gtk.SearchEntry;
 	private readonly _scrollWindow: Gtk.ScrolledWindow;
 
@@ -109,7 +114,7 @@ class AppSelectionPopover extends Gtk.Popover {
 
 		list.connect('row-activated', (_list, row) => {
 			const item = filterModel.get_item(row.get_index());
-			this.emit('activate', item);
+			if (item) this.emit('activate', item);
 			this.hide();
 		});
 
