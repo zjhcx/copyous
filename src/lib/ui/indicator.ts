@@ -18,19 +18,25 @@ import type CopyousExtension from '../../extension.js';
 import { Color } from '../common/color.js';
 import { ItemType } from '../common/constants.js';
 import { registerClass } from '../common/gjs.js';
+import type { SignalMethods } from '../common/gjs.js';
 import { Icon, loadIcon } from '../common/icons.js';
 import { ClipboardHistory, IndicatorDisplay } from '../common/settings.js';
 import { ClipboardEntry } from '../database/database.js';
-import { VERSION } from '../misc/compatibility.js';
+import { VERSION, shouldReduceMotion } from '../misc/compatibility.js';
+
+const ConfirmClearHistoryDialogSignals = {
+	'clear-history': {
+		param_types: [GObject.TYPE_INT],
+	},
+} as const;
 
 @registerClass({
-	Signals: {
-		'clear-history': {
-			param_types: [GObject.TYPE_INT],
-		},
-	},
+	Signals: ConfirmClearHistoryDialogSignals,
 })
 export class ConfirmClearHistoryDialog extends ModalDialog.ModalDialog {
+	declare connect: SignalMethods<this, typeof ConfirmClearHistoryDialogSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ConfirmClearHistoryDialogSignals>['emit'];
+
 	constructor() {
 		super();
 
@@ -63,18 +69,23 @@ export class ConfirmClearHistoryDialog extends ModalDialog.ModalDialog {
 	}
 }
 
+const ClipboardIndicatorSignals = {
+	'open-dialog': {},
+	'clear-history': {
+		param_types: [GObject.TYPE_INT],
+	},
+} as const;
+
 @registerClass({
 	Properties: {
 		incognito: GObject.ParamSpec.boolean('incognito', null, null, GObject.ParamFlags.READWRITE, false),
 	},
-	Signals: {
-		'open-dialog': {},
-		'clear-history': {
-			param_types: [GObject.TYPE_INT],
-		},
-	},
+	Signals: ClipboardIndicatorSignals,
 })
 export class ClipboardIndicator extends PanelMenu.Button {
+	declare connect: SignalMethods<this, typeof ClipboardIndicatorSignals, PanelMenu.Button>['connect'];
+	declare emit: SignalMethods<this, typeof ClipboardIndicatorSignals, PanelMenu.Button>['emit'];
+
 	private _incognito: boolean = false;
 
 	declare menu: PopupMenu.PopupMenu;
@@ -169,7 +180,7 @@ export class ClipboardIndicator extends PanelMenu.Button {
 	}
 
 	animate() {
-		if (this._icon.visible && this.ext.settings.get_boolean('wiggle-indicator')) {
+		if (this._icon.visible && this.ext.settings.get_boolean('wiggle-indicator') && !shouldReduceMotion()) {
 			animationUtils.wiggle(this._icon, { offset: 2, duration: 65, wiggleCount: 3 });
 		}
 	}

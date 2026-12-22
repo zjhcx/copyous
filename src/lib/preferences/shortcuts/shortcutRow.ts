@@ -8,6 +8,7 @@ import Gtk from 'gi://Gtk';
 import { gettext as _ } from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 
 import { registerClass } from '../../common/gjs.js';
+import type { SignalMethods } from '../../common/gjs.js';
 
 const ShortcutLabel = ('ShortcutLabel' in Gtk && !('ShortcutLabel' in Adw) ? (Gtk as typeof Adw) : Adw).ShortcutLabel;
 
@@ -62,14 +63,18 @@ function isValidBinding(keyval: number, keycode: number, mask: Gdk.ModifierType)
 	return Gtk.accelerator_valid(keyval, mask);
 }
 
-@registerClass({
-	Signals: {
-		'shortcut-entered': {
-			param_types: [GObject.TYPE_STRING],
-		},
+const ShortcutDialogSignals = {
+	'shortcut-entered': {
+		param_types: [GObject.TYPE_STRING],
 	},
+} as const;
+
+@registerClass({
+	Signals: ShortcutDialogSignals,
 })
 class ShortcutDialog extends Adw.Dialog {
+	declare connect: SignalMethods<this, typeof ShortcutDialogSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ShortcutDialogSignals>['emit'];
 	private _shortcutsInhibited: boolean;
 	private readonly _controller: Gtk.EventControllerKey;
 

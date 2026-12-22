@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Copyous\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 13:53+0000\n"
+"POT-Creation-Date: 2026-12-22 10:07+0000\n"
 "PO-Revision-Date: 2025-12-06 04:59+0100\n"
 "Last-Translator: Axel Haustant <noirbizarre@gmail.com>\n"
 "Language-Team: \n"
@@ -44,27 +44,27 @@ msgid "Convert"
 msgstr "Convertir"
 
 #: src/lib/common/actions.ts:229
-#: src/lib/preferences/actions/actionDialog.ts:533
+#: src/lib/preferences/actions/actionDialog.ts:534
 msgid "Rgb"
 msgstr "RVB"
 
 #: src/lib/common/actions.ts:230
-#: src/lib/preferences/actions/actionDialog.ts:534
+#: src/lib/preferences/actions/actionDialog.ts:535
 msgid "Hex"
 msgstr "Hex"
 
 #: src/lib/common/actions.ts:231
-#: src/lib/preferences/actions/actionDialog.ts:535
+#: src/lib/preferences/actions/actionDialog.ts:536
 msgid "Hsl"
 msgstr "TSL"
 
 #: src/lib/common/actions.ts:238
-#: src/lib/preferences/actions/actionDialog.ts:542
+#: src/lib/preferences/actions/actionDialog.ts:543
 msgid "Oklch"
 msgstr "Oklch"
 
 #: src/lib/common/actions.ts:244
-#: src/lib/preferences/actions/actionDialog.ts:257
+#: src/lib/preferences/actions/actionDialog.ts:258
 msgid "QR Code"
 msgstr "Code QR"
 
@@ -126,8 +126,8 @@ msgstr "Couleur copiée"
 #: src/lib/preferences/general/feedbackSettings.ts:259
 #: src/lib/preferences/general/feedbackSettings.ts:308
 #: src/lib/preferences/shortcuts/itemShortcuts.ts:39
-#: src/lib/ui/components/editDialog.ts:220
-#: src/lib/ui/components/editDialog.ts:247
+#: src/lib/ui/components/editDialog.ts:221
+#: src/lib/ui/components/editDialog.ts:248
 msgid "None"
 msgstr "Aucun"
 
@@ -138,60 +138,60 @@ msgid "Default Actions"
 msgstr "Actions par défaut"
 
 #: src/lib/preferences/actions/actionDefaults.ts:132
-#: src/lib/preferences/actions/actionDialog.ts:175
-#: src/lib/preferences/actions/actionDialog.ts:364
+#: src/lib/preferences/actions/actionDialog.ts:176
+#: src/lib/preferences/actions/actionDialog.ts:365
 #: src/lib/preferences/customization/items/fileItemCustomization.ts:69
 #: src/lib/ui/items/textItem.ts:24
 msgid "Text"
 msgstr "Texte"
 
 #: src/lib/preferences/actions/actionDefaults.ts:136
-#: src/lib/preferences/actions/actionDialog.ts:176
-#: src/lib/preferences/actions/actionDialog.ts:367
+#: src/lib/preferences/actions/actionDialog.ts:177
+#: src/lib/preferences/actions/actionDialog.ts:368
 #: src/lib/ui/items/codeItem.ts:23
 msgid "Code"
 msgstr "Code"
 
 #: src/lib/preferences/actions/actionDefaults.ts:140
-#: src/lib/preferences/actions/actionDialog.ts:177
-#: src/lib/preferences/actions/actionDialog.ts:370
+#: src/lib/preferences/actions/actionDialog.ts:178
+#: src/lib/preferences/actions/actionDialog.ts:371
 #: src/lib/preferences/customization/items/fileItemCustomization.ts:79
 #: src/lib/ui/items/imageItem.ts:38
 msgid "Image"
 msgstr "Image"
 
 #: src/lib/preferences/actions/actionDefaults.ts:144
-#: src/lib/preferences/actions/actionDialog.ts:178
-#: src/lib/preferences/actions/actionDialog.ts:373
+#: src/lib/preferences/actions/actionDialog.ts:179
+#: src/lib/preferences/actions/actionDialog.ts:374
 #: src/lib/ui/items/fileItem.ts:52
 msgid "File"
 msgstr "Fichier"
 
 #: src/lib/preferences/actions/actionDefaults.ts:148
-#: src/lib/preferences/actions/actionDialog.ts:179
-#: src/lib/preferences/actions/actionDialog.ts:376
+#: src/lib/preferences/actions/actionDialog.ts:180
+#: src/lib/preferences/actions/actionDialog.ts:377
 #: src/lib/ui/items/filesItem.ts:140
 msgid "Files"
 msgstr "Fichiers"
 
 #: src/lib/preferences/actions/actionDefaults.ts:152
-#: src/lib/preferences/actions/actionDialog.ts:180
-#: src/lib/preferences/actions/actionDialog.ts:379
+#: src/lib/preferences/actions/actionDialog.ts:181
+#: src/lib/preferences/actions/actionDialog.ts:380
 #: src/lib/preferences/customization/items/linkItemCustomization.ts:45
 #: src/lib/ui/items/linkItem.ts:308
 msgid "Link"
 msgstr "Lien"
 
 #: src/lib/preferences/actions/actionDefaults.ts:158
-#: src/lib/preferences/actions/actionDialog.ts:181
-#: src/lib/preferences/actions/actionDialog.ts:382
+#: src/lib/preferences/actions/actionDialog.ts:182
+#: src/lib/preferences/actions/actionDialog.ts:383
 msgid "Character"
 msgstr "Caractère"
 
 #: src/lib/preferences/actions/actionDefaults.ts:165
-#: src/lib/preferences/actions/actionDialog.ts:182
-#: src/lib/preferences/actions/actionDialog.ts:257
-#: src/lib/preferences/actions/actionDialog.ts:385
+#: src/lib/preferences/actions/actionDialog.ts:183
+#: src/lib/preferences/actions/actionDialog.ts:258
+#: src/lib/preferences/actions/actionDialog.ts:386
 #: src/lib/ui/items/colorItem.ts:71
 msgid "Color"
 msgstr "Couleur"
@@ -208,29 +208,29 @@ msgstr "Types"
 msgid "Select which types are allowed"
 msgstr "Sélectionnez les types autorisés"
 
-#: src/lib/preferences/actions/actionDialog.ts:234
+#: src/lib/preferences/actions/actionDialog.ts:235
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:34
-#: src/lib/preferences/actions/actionsGroup.ts:33
+#: src/lib/preferences/actions/actionsGroup.ts:34
 #: src/lib/preferences/actions/actionsPage.ts:21
 #: src/lib/preferences/actions/actionsPage.ts:34
 #: src/lib/preferences/customization/items/exclusions.ts:90
-#: src/lib/preferences/dependencies/dependencies.ts:224
-#: src/lib/preferences/general/appExclusionSettings.ts:171
-#: src/lib/preferences/shortcuts/shortcutRow.ts:131
-#: src/lib/ui/components/editDialog.ts:309 src/lib/ui/indicator.ts:47
+#: src/lib/preferences/dependencies/dependencies.ts:225
+#: src/lib/preferences/general/appExclusionSettings.ts:176
+#: src/lib/preferences/shortcuts/shortcutRow.ts:136
+#: src/lib/ui/components/editDialog.ts:310 src/lib/ui/indicator.ts:53
 msgid "Cancel"
 msgstr "Annuler"
 
-#: src/lib/preferences/actions/actionDialog.ts:256
+#: src/lib/preferences/actions/actionDialog.ts:257
 msgid "Kind"
 msgstr "Type"
 
-#: src/lib/preferences/actions/actionDialog.ts:257
-#: src/lib/preferences/actions/actionDialog.ts:401
+#: src/lib/preferences/actions/actionDialog.ts:258
+#: src/lib/preferences/actions/actionDialog.ts:402
 msgid "Command"
 msgstr "Commande"
 
-#: src/lib/preferences/actions/actionDialog.ts:347
+#: src/lib/preferences/actions/actionDialog.ts:348
 msgid ""
 "The regular expression does not use any flags for matching. Leaving this "
 "empty will match everything."
@@ -238,19 +238,19 @@ msgstr ""
 "L'expression régulière n'utilise aucun drapeau pour la correspondance. "
 "Laisser ce champ vide correspondra à tout."
 
-#: src/lib/preferences/actions/actionDialog.ts:361
+#: src/lib/preferences/actions/actionDialog.ts:362
 msgid "Type"
 msgstr "Type"
 
-#: src/lib/preferences/actions/actionDialog.ts:362
+#: src/lib/preferences/actions/actionDialog.ts:363
 msgid "Example"
 msgstr "Exemple"
 
-#: src/lib/preferences/actions/actionDialog.ts:393
+#: src/lib/preferences/actions/actionDialog.ts:394
 msgid "Regular Expression"
 msgstr "Expression régulière"
 
-#: src/lib/preferences/actions/actionDialog.ts:406
+#: src/lib/preferences/actions/actionDialog.ts:407
 msgid ""
 "Clipboard content will be provided via stdin. Capture groups of the regular "
 "expression will be passed as positional parameters $1, $2, $3, ..."
@@ -259,108 +259,108 @@ msgstr ""
 "de l'expression régulière seront passés comme paramètres positionnels $1, "
 "$2, $3, ..."
 
-#: src/lib/preferences/actions/actionDialog.ts:441
-#: src/lib/preferences/actions/actionDialog.ts:523
-#: src/lib/preferences/actions/actionDialog.ts:611
+#: src/lib/preferences/actions/actionDialog.ts:442
+#: src/lib/preferences/actions/actionDialog.ts:524
+#: src/lib/preferences/actions/actionDialog.ts:612
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:47
 msgid "Name"
 msgstr "Nom"
 
-#: src/lib/preferences/actions/actionDialog.ts:459
-#: src/lib/preferences/actions/actionDialog.ts:550
+#: src/lib/preferences/actions/actionDialog.ts:460
+#: src/lib/preferences/actions/actionDialog.ts:551
 msgid "Output"
 msgstr "Sortie"
 
-#: src/lib/preferences/actions/actionDialog.ts:460
-#: src/lib/preferences/actions/actionDialog.ts:551
+#: src/lib/preferences/actions/actionDialog.ts:461
+#: src/lib/preferences/actions/actionDialog.ts:552
 msgid "Select how to handle the output"
 msgstr "Sélectionnez comment gérer la sortie"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
-#: src/lib/preferences/actions/actionDialog.ts:552
+#: src/lib/preferences/actions/actionDialog.ts:462
+#: src/lib/preferences/actions/actionDialog.ts:553
 #: src/lib/ui/components/qrCodeDialog.ts:154
 msgid "Copy"
 msgstr "Copier"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
+#: src/lib/preferences/actions/actionDialog.ts:462
 msgid "Ignore"
 msgstr "Ignorer"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
-#: src/lib/preferences/actions/actionDialog.ts:552
+#: src/lib/preferences/actions/actionDialog.ts:462
+#: src/lib/preferences/actions/actionDialog.ts:553
 msgid "Paste"
 msgstr "Coller"
 
-#: src/lib/preferences/actions/actionDialog.ts:466
-#: src/lib/preferences/actions/actionDialog.ts:557
-#: src/lib/preferences/actions/actionDialog.ts:621
+#: src/lib/preferences/actions/actionDialog.ts:467
+#: src/lib/preferences/actions/actionDialog.ts:558
+#: src/lib/preferences/actions/actionDialog.ts:622
 msgid "Shortcut"
 msgstr "Raccourci"
 
-#: src/lib/preferences/actions/actionDialog.ts:530
+#: src/lib/preferences/actions/actionDialog.ts:531
 msgid "Color Space"
 msgstr "Espace de couleur"
 
-#: src/lib/preferences/actions/actionDialog.ts:531
+#: src/lib/preferences/actions/actionDialog.ts:532
 msgid "Select which color space to convert to"
 msgstr "Sélectionnez l'espace de couleur vers lequel convertir"
 
-#: src/lib/preferences/actions/actionDialog.ts:536
+#: src/lib/preferences/actions/actionDialog.ts:537
 msgid "Hwb"
 msgstr "Teinte/Blancheur/Noirceur"
 
-#: src/lib/preferences/actions/actionDialog.ts:537
+#: src/lib/preferences/actions/actionDialog.ts:538
 msgid "Linear Rgb"
 msgstr "RVB linéaire"
 
-#: src/lib/preferences/actions/actionDialog.ts:538
+#: src/lib/preferences/actions/actionDialog.ts:539
 msgid "Xyz"
 msgstr "XYZ"
 
-#: src/lib/preferences/actions/actionDialog.ts:539
+#: src/lib/preferences/actions/actionDialog.ts:540
 msgid "Lab"
 msgstr "Lab"
 
-#: src/lib/preferences/actions/actionDialog.ts:540
+#: src/lib/preferences/actions/actionDialog.ts:541
 msgid "Lch"
 msgstr "LCh"
 
-#: src/lib/preferences/actions/actionDialog.ts:541
+#: src/lib/preferences/actions/actionDialog.ts:542
 msgid "Oklab"
 msgstr "Oklab"
 
-#: src/lib/preferences/actions/actionDialog.ts:655
+#: src/lib/preferences/actions/actionDialog.ts:656
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:73
-#: src/lib/preferences/actions/actionsGroup.ts:550
+#: src/lib/preferences/actions/actionsGroup.ts:556
 #: src/lib/preferences/customization/items/exclusions.ts:92
-#: src/lib/preferences/general/appExclusionSettings.ts:173
+#: src/lib/preferences/general/appExclusionSettings.ts:178
 msgid "Add"
 msgstr "Ajouter"
 
-#: src/lib/preferences/actions/actionDialog.ts:655
-#: src/lib/preferences/actions/actionsGroup.ts:100
-#: src/lib/preferences/actions/actionsGroup.ts:568
+#: src/lib/preferences/actions/actionDialog.ts:656
+#: src/lib/preferences/actions/actionsGroup.ts:105
+#: src/lib/preferences/actions/actionsGroup.ts:574
 msgid "Add Action"
 msgstr "Ajouter une action"
 
-#: src/lib/preferences/actions/actionDialog.ts:662
+#: src/lib/preferences/actions/actionDialog.ts:663
 msgid "Edit Action"
 msgstr "Modifier l'action"
 
-#: src/lib/preferences/actions/actionDialog.ts:662
-#: src/lib/ui/components/editDialog.ts:316
+#: src/lib/preferences/actions/actionDialog.ts:663
+#: src/lib/ui/components/editDialog.ts:317
 msgid "Save"
 msgstr "Enregistrer"
 
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:73
-#: src/lib/preferences/actions/actionsGroup.ts:569
+#: src/lib/preferences/actions/actionsGroup.ts:575
 msgid "Add Submenu"
 msgstr "Ajouter un sous-menu"
 
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:80
-#: src/lib/preferences/actions/actionsGroup.ts:125
-#: src/lib/preferences/actions/actionsGroup.ts:423
-#: src/lib/ui/components/clipboardItemMenu.ts:94
+#: src/lib/preferences/actions/actionsGroup.ts:130
+#: src/lib/preferences/actions/actionsGroup.ts:429
+#: src/lib/ui/components/clipboardItemMenu.ts:95
 msgid "Edit"
 msgstr "Modifier"
 
@@ -368,31 +368,31 @@ msgstr "Modifier"
 msgid "Edit Submenu"
 msgstr "Modifier le sous-menu"
 
-#: src/lib/preferences/actions/actionsGroup.ts:34
-#: src/lib/preferences/actions/actionsGroup.ts:126
-#: src/lib/preferences/actions/actionsGroup.ts:424
+#: src/lib/preferences/actions/actionsGroup.ts:35
+#: src/lib/preferences/actions/actionsGroup.ts:131
+#: src/lib/preferences/actions/actionsGroup.ts:430
 msgid "Delete"
 msgstr "Supprimer"
 
-#: src/lib/preferences/actions/actionsGroup.ts:91
-#: src/lib/preferences/actions/actionsGroup.ts:529
+#: src/lib/preferences/actions/actionsGroup.ts:96
+#: src/lib/preferences/actions/actionsGroup.ts:535
 msgid "No Actions"
 msgstr "Aucune action"
 
-#: src/lib/preferences/actions/actionsGroup.ts:180
+#: src/lib/preferences/actions/actionsGroup.ts:185
 msgid "Delete Submenu?"
 msgstr "Supprimer le sous-menu ?"
 
-#: src/lib/preferences/actions/actionsGroup.ts:181
+#: src/lib/preferences/actions/actionsGroup.ts:186
 msgid "Deleting the submenu will delete all actions in the submenu"
 msgstr ""
 "La suppression du sous-menu supprimera toutes les actions qu'il contient"
 
-#: src/lib/preferences/actions/actionsGroup.ts:446
+#: src/lib/preferences/actions/actionsGroup.ts:452
 msgid "Delete Action?"
 msgstr "Supprimer l'action ?"
 
-#: src/lib/preferences/actions/actionsGroup.ts:518
+#: src/lib/preferences/actions/actionsGroup.ts:524
 #: src/lib/preferences/actions/actionsPage.ts:57
 msgid "Actions"
 msgstr "Actions"
@@ -814,7 +814,7 @@ msgstr "Aperçu affiché"
 msgid "Preview Hidden"
 msgstr "Aperçu masqué"
 
-#: src/lib/preferences/customization/items/exclusions.ts:291
+#: src/lib/preferences/customization/items/exclusions.ts:293
 msgid "No Exclusion Patterns"
 msgstr "Aucun motif d'exclusion"
 
@@ -1140,12 +1140,12 @@ msgstr "Couleur de la recherche"
 msgid "Set the background color of the search bar"
 msgstr "Définit la couleur de fond de la barre de recherche"
 
-#: src/lib/preferences/dependencies/dependencies.ts:153
-#: src/lib/preferences/dependencies/dependencies.ts:440
+#: src/lib/preferences/dependencies/dependencies.ts:154
+#: src/lib/preferences/dependencies/dependencies.ts:445
 msgid "Libgda Not Installed"
 msgstr "Libgda non installé"
 
-#: src/lib/preferences/dependencies/dependencies.ts:155
+#: src/lib/preferences/dependencies/dependencies.ts:156
 msgid ""
 "Libgda is required to store clipboard history between sessions. Install "
 "either libgda 5.0 or 6.0 with SQLite support to use this feature. After "
@@ -1156,25 +1156,25 @@ msgstr ""
 "cette fonctionnalité. Après l'installation de libgda, vous devrez vous "
 "déconnecter ou redémarrer votre système."
 
-#: src/lib/preferences/dependencies/dependencies.ts:159
+#: src/lib/preferences/dependencies/dependencies.ts:160
 msgid "Install Libgda"
 msgstr "Installer Libgda"
 
-#: src/lib/preferences/dependencies/dependencies.ts:172
-#: src/lib/preferences/dependencies/dependencies.ts:442
+#: src/lib/preferences/dependencies/dependencies.ts:173
+#: src/lib/preferences/dependencies/dependencies.ts:447
 msgid "Highlight.js Not Installed"
 msgstr "Highlight.js non installé"
 
-#: src/lib/preferences/dependencies/dependencies.ts:173
+#: src/lib/preferences/dependencies/dependencies.ts:174
 msgid "Highlight.js is required to display syntax highlighted code."
 msgstr ""
 "Highlight.js est nécessaire pour afficher le code avec coloration syntaxique."
 
-#: src/lib/preferences/dependencies/dependencies.ts:177
+#: src/lib/preferences/dependencies/dependencies.ts:178
 msgid "Manual Installation"
 msgstr "Installation manuelle"
 
-#: src/lib/preferences/dependencies/dependencies.ts:191
+#: src/lib/preferences/dependencies/dependencies.ts:192
 msgid ""
 "You can manually install highlight.js by downloading highlight.min.js from "
 "\"Url\" to \"Install Location\"."
@@ -1182,24 +1182,24 @@ msgstr ""
 "Vous pouvez installer manuellement highlight.js en téléchargeant highlight."
 "min.js de \"Url\" vers \"Emplacement d'installation\"."
 
-#: src/lib/preferences/dependencies/dependencies.ts:208
+#: src/lib/preferences/dependencies/dependencies.ts:209
 msgid "Url"
 msgstr "URL"
 
-#: src/lib/preferences/dependencies/dependencies.ts:217
+#: src/lib/preferences/dependencies/dependencies.ts:218
 msgid "Install Location"
 msgstr "Emplacement d'installation"
 
-#: src/lib/preferences/dependencies/dependencies.ts:226
+#: src/lib/preferences/dependencies/dependencies.ts:227
 msgid "Install"
 msgstr "Installer"
 
-#: src/lib/preferences/dependencies/dependencies.ts:355
-#: src/lib/preferences/dependencies/dependencies.ts:441
+#: src/lib/preferences/dependencies/dependencies.ts:360
+#: src/lib/preferences/dependencies/dependencies.ts:446
 msgid "GSound Not Installed"
 msgstr "GSound non installé"
 
-#: src/lib/preferences/dependencies/dependencies.ts:357
+#: src/lib/preferences/dependencies/dependencies.ts:362
 msgid ""
 "GSound is required to play sound effects. Install GSound to use this "
 "feature. After installing GSound you will need to log out or restart your "
@@ -1209,102 +1209,102 @@ msgstr ""
 "utiliser cette fonctionnalité. Après l'installation de GSound, vous devrez "
 "vous déconnecter ou redémarrer votre système."
 
-#: src/lib/preferences/dependencies/dependencies.ts:360
+#: src/lib/preferences/dependencies/dependencies.ts:365
 msgid "Install GSound"
 msgstr "Installer GSound"
 
-#: src/lib/preferences/dependencies/dependencies.ts:373
+#: src/lib/preferences/dependencies/dependencies.ts:378
 msgid "Starting Highlight.js Download"
 msgstr "Début du téléchargement de Highlight.js"
 
-#: src/lib/preferences/dependencies/dependencies.ts:393
+#: src/lib/preferences/dependencies/dependencies.ts:398
 msgid "Error Installing Highlight.js"
 msgstr "Erreur lors de l'installation de Highlight.js"
 
-#: src/lib/preferences/dependencies/dependencies.ts:393
+#: src/lib/preferences/dependencies/dependencies.ts:398
 msgid "Successfully Installed Highlight.js"
 msgstr "Highlight.js installé avec succès"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:240
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:245
 #, javascript-format
 msgid "Successfully Installed %s"
 msgstr "%s installé avec succès"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:241
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:246
 #, javascript-format
 msgid "Error Installing %s"
 msgstr "Erreur lors de l'installation de %s"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:261
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:266
 #, javascript-format
 msgid "Successfully Uninstalled %s"
 msgstr "%s désinstallé avec succès"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:262
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:267
 #, javascript-format
 msgid "Error Uninstalling %s"
 msgstr "Erreur lors de la désinstallation de %s"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:288
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:385
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:293
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:390
 msgid "Manage Highlight.js"
 msgstr "Gérer Highlight.js"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:300
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:305
 msgid "Languages"
 msgstr "Langues"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:321
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:326
 #: src/lib/preferences/shortcuts/searchShortcuts.ts:51
 msgid "Search"
 msgstr "Recherche"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:378
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:383
 msgid "Dependencies"
 msgstr "Dépendances"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:386
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:391
 msgid "Manage the Highlight.js installation"
 msgstr "Gérer l'installation de Highlight.js"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:40
+#: src/lib/preferences/general/appExclusionSettings.ts:45
 msgid "Search apps"
 msgstr "Rechercher des applications"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:75
+#: src/lib/preferences/general/appExclusionSettings.ts:80
 msgid "No Apps Found"
 msgstr "Aucune application trouvée"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:167
+#: src/lib/preferences/general/appExclusionSettings.ts:172
 msgid "Add App Exclusion"
 msgstr "Ajouter une exclusion d'application"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:168
+#: src/lib/preferences/general/appExclusionSettings.ts:173
 msgid "Enter the WM Class of the application you want to exclude:"
 msgstr "Entrez la classe WM de l'application que vous souhaitez exclure :"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:182
+#: src/lib/preferences/general/appExclusionSettings.ts:187
 msgid "WM Class"
 msgstr "Classe WM"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:258
+#: src/lib/preferences/general/appExclusionSettings.ts:263
 msgid "No Exclusions"
 msgstr "Aucune exclusion"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:293
-#: src/lib/preferences/general/appExclusionSettings.ts:304
+#: src/lib/preferences/general/appExclusionSettings.ts:298
+#: src/lib/preferences/general/appExclusionSettings.ts:309
 msgid "App Exclusions"
 msgstr "Exclusions d'applications"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:317
+#: src/lib/preferences/general/appExclusionSettings.ts:322
 msgid "Exclusions"
 msgstr "Exclusions"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:323
+#: src/lib/preferences/general/appExclusionSettings.ts:328
 msgid "Manage App Exclusions"
 msgstr "Gérer les exclusions d'applications"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:324
+#: src/lib/preferences/general/appExclusionSettings.ts:329
 msgid "Manage apps that will be excluded from clipboard history"
 msgstr ""
 "Gérer les applications qui seront exclues de l'historique du presse-papiers"
@@ -1503,23 +1503,23 @@ msgstr ""
 msgid "JSON"
 msgstr ""
 
-#: src/lib/preferences/general/historySettings.ts:99
+#: src/lib/preferences/general/historySettings.ts:103
 msgid "Database"
 msgstr ""
 
-#: src/lib/preferences/general/historySettings.ts:100
+#: src/lib/preferences/general/historySettings.ts:104
 msgid "Select which database type to use for storing your clipboard"
 msgstr ""
 
-#: src/lib/preferences/general/historySettings.ts:125
+#: src/lib/preferences/general/historySettings.ts:129
 msgid "Database Location"
 msgstr "Emplacement de la base de données"
 
-#: src/lib/preferences/general/historySettings.ts:133
+#: src/lib/preferences/general/historySettings.ts:137
 msgid "Clipboard History"
 msgstr "Historique du presse-papiers"
 
-#: src/lib/preferences/general/historySettings.ts:135
+#: src/lib/preferences/general/historySettings.ts:139
 msgid ""
 "Choose what to do with your clipboard history when you restart, log out, or "
 "shut down your system"
@@ -1527,35 +1527,35 @@ msgstr ""
 "Choisissez ce qu'il advient de votre historique du presse-papiers lorsque "
 "vous redémarrez, vous déconnectez ou éteignez votre système"
 
-#: src/lib/preferences/general/historySettings.ts:137
-#: src/lib/ui/clipboardDialog.ts:131 src/lib/ui/clipboardDialog.ts:239
-#: src/lib/ui/indicator.ts:54
+#: src/lib/preferences/general/historySettings.ts:141
+#: src/lib/ui/clipboardDialog.ts:137 src/lib/ui/clipboardDialog.ts:245
+#: src/lib/ui/indicator.ts:60
 msgid "Clear"
 msgstr "Effacer"
 
-#: src/lib/preferences/general/historySettings.ts:137
+#: src/lib/preferences/general/historySettings.ts:141
 msgid "Keep All"
 msgstr "Tout conserver"
 
-#: src/lib/preferences/general/historySettings.ts:137
+#: src/lib/preferences/general/historySettings.ts:141
 msgid "Keep Pinned/Tagged"
 msgstr "Conserver les éléments épinglés/marqués"
 
-#: src/lib/preferences/general/historySettings.ts:143
+#: src/lib/preferences/general/historySettings.ts:147
 msgid "History Length"
 msgstr "Longueur de l'historique"
 
-#: src/lib/preferences/general/historySettings.ts:144
+#: src/lib/preferences/general/historySettings.ts:148
 msgid "Select how many items to keep in the clipboard history"
 msgstr ""
 "Sélectionnez le nombre d'éléments à conserver dans l'historique du presse-"
 "papiers"
 
-#: src/lib/preferences/general/historySettings.ts:150
+#: src/lib/preferences/general/historySettings.ts:154
 msgid "History Time Limit"
 msgstr "Limite de temps de l'historique"
 
-#: src/lib/preferences/general/historySettings.ts:152
+#: src/lib/preferences/general/historySettings.ts:156
 msgid ""
 "Select how many minutes to keep items in the clipboard history. Set to 0 to "
 "disable the time limit"
@@ -1760,15 +1760,15 @@ msgstr "Faire défiler le type d'élément"
 msgid "Cycle Item Tag"
 msgstr "Faire défiler l'étiquette de l'élément"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:78
+#: src/lib/preferences/shortcuts/shortcutRow.ts:83
 msgid "Set Shortcut"
 msgstr "Définir le raccourci"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:126
+#: src/lib/preferences/shortcuts/shortcutRow.ts:131
 msgid "Disable Shortcut"
 msgstr "Désactiver le raccourci"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:219
+#: src/lib/preferences/shortcuts/shortcutRow.ts:224
 msgid "Disabled"
 msgstr "Désactivé"
 
@@ -1816,7 +1816,7 @@ msgstr "Fichier manquant"
 msgid "Error"
 msgstr "Erreur"
 
-#: src/lib/ui/components/editDialog.ts:272
+#: src/lib/ui/components/editDialog.ts:273
 msgid "Edit Clipboard Item"
 msgstr "Modifier l'élément du presse-papiers"
 
@@ -1824,31 +1824,31 @@ msgstr "Modifier l'élément du presse-papiers"
 msgid "Close"
 msgstr "Fermer"
 
-#: src/lib/ui/indicator.ts:38
+#: src/lib/ui/indicator.ts:44
 msgid "Clear Clipboard History?"
 msgstr "Effacer l'historique du presse-papiers ?"
 
-#: src/lib/ui/indicator.ts:39
+#: src/lib/ui/indicator.ts:45
 msgid "Are you sure you want to clear your clipboard history?"
 msgstr "Êtes-vous sûr de vouloir effacer votre historique du presse-papiers ?"
 
-#: src/lib/ui/indicator.ts:43
+#: src/lib/ui/indicator.ts:49
 msgid "Clear Pinned/Tagged Items"
 msgstr "Effacer les éléments épinglés/marqués"
 
-#: src/lib/ui/indicator.ts:102
+#: src/lib/ui/indicator.ts:113
 msgid "Incognito Mode"
 msgstr "Mode Incognito"
 
-#: src/lib/ui/indicator.ts:105
+#: src/lib/ui/indicator.ts:116
 msgid "Clear History"
 msgstr "Effacer l'historique"
 
-#: src/lib/ui/indicator.ts:106
+#: src/lib/ui/indicator.ts:117
 msgid "Settings"
 msgstr "Paramètres"
 
-#: src/lib/ui/indicator.ts:195
+#: src/lib/ui/indicator.ts:206
 #, javascript-format
 msgid "%d File"
 msgid_plural "%d Files"
@@ -1889,43 +1889,43 @@ msgstr "Le presse-papiers est vide"
 msgid "No Items Found"
 msgstr "Aucun élément trouvé"
 
-#: src/lib/ui/searchEntry.ts:164
+#: src/lib/ui/searchEntry.ts:165
 msgid "__All"
 msgstr "__Tout"
 
-#: src/lib/ui/searchEntry.ts:168
+#: src/lib/ui/searchEntry.ts:169
 msgid "__Text"
 msgstr "__Texte"
 
-#: src/lib/ui/searchEntry.ts:169
+#: src/lib/ui/searchEntry.ts:170
 msgid "__Code"
 msgstr "__Code"
 
-#: src/lib/ui/searchEntry.ts:170
+#: src/lib/ui/searchEntry.ts:171
 msgid "__Image"
 msgstr "__Image"
 
-#: src/lib/ui/searchEntry.ts:171
+#: src/lib/ui/searchEntry.ts:172
 msgid "__File"
 msgstr "__Fichier"
 
-#: src/lib/ui/searchEntry.ts:172
+#: src/lib/ui/searchEntry.ts:173
 msgid "File__s"
 msgstr "Fichier__s"
 
-#: src/lib/ui/searchEntry.ts:173
+#: src/lib/ui/searchEntry.ts:174
 msgid "__Link"
 msgstr "__Lien"
 
-#: src/lib/ui/searchEntry.ts:174
+#: src/lib/ui/searchEntry.ts:175
 msgid "C__haracter"
 msgstr "C__aractère"
 
-#: src/lib/ui/searchEntry.ts:175
+#: src/lib/ui/searchEntry.ts:176
 msgid "Colo__r"
 msgstr "Couleu__r"
 
-#: src/lib/ui/searchEntry.ts:290
+#: src/lib/ui/searchEntry.ts:295
 msgid "Type to search"
 msgstr "Tapez pour rechercher"
 

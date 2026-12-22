@@ -64,13 +64,26 @@ const src = `
 	float alpha = rounded_rect_coverage(p, bounds, radius);
 	cogl_color_out = vec4(c.rgb * alpha, min(alpha, c.a));`;
 
-type HoleEffectBaseType = new () => Shell.GLSLEffect & {
+// Shell.GLSLEffect was removed in GNOME 51 in favor of Clutter.ShaderEffect
+type LegacyGLSLEffect = Clutter.OffscreenEffect & {
+	add_glsl_snippet(hook: Cogl.SnippetHook, declarations: string, code: string, isReplace: boolean): void;
+	get_uniform_location(name: string): number;
+	set_uniform_float(uniform: number, nComponents: number, value: number[]): void;
+	vfunc_build_pipeline(): void;
+};
+
+type LegacyShell = typeof Shell & {
+	GLSLEffect?: new () => LegacyGLSLEffect;
+};
+
+type HoleEffectBaseType = new () => Clutter.OffscreenEffect & {
 	setUniform(name: string, n_components: number, value: number[]): void;
 };
 
 let HoleEffectBase: HoleEffectBaseType;
-if (Shell.GLSLEffect) {
-	HoleEffectBase = class extends Shell.GLSLEffect {
+const LegacyGLSLEffectClass = (Shell as LegacyShell).GLSLEffect;
+if (LegacyGLSLEffectClass) {
+	HoleEffectBase = class extends LegacyGLSLEffectClass {
 		override vfunc_build_pipeline() {
 			this.add_glsl_snippet(Cogl.SnippetHook.FRAGMENT, dec, src, true);
 		}
@@ -81,19 +94,16 @@ if (Shell.GLSLEffect) {
 	};
 } else {
 	HoleEffectBase = class extends Clutter.ShaderEffect {
-		vfunc_get_static_snippet(): Cogl.Snippet {
+		override vfunc_get_static_snippet(): Cogl.Snippet {
 			const snippet = Cogl.Snippet.new(Cogl.SnippetHook.FRAGMENT, dec, null);
 			snippet.set_replace(src);
 			return snippet;
 		}
 
 		setUniform(name: string, n_components: number, value: number[]) {
-			type ShaderEffect = this & {
-				set_uniform_float(name: string, n_components: number, value: number[]): void;
-			};
-			(this as ShaderEffect).set_uniform_float(name, n_components, value);
+			this.set_uniform_float(name, n_components, value);
 		}
-	} as unknown as HoleEffectBaseType;
+	};
 }
 
 GObject.registerClass(HoleEffectBase);

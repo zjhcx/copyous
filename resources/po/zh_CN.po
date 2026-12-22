@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Copyous\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 13:53+0000\n"
+"POT-Creation-Date: 2026-12-22 10:07+0000\n"
 "PO-Revision-Date: 2025-12-19 18:30+0800\n"
 "Last-Translator: everyx <lunt.luo@gmail.com>\n"
 "Language-Team: Chinese (China)\n"
@@ -44,27 +44,27 @@ msgid "Convert"
 msgstr "转换"
 
 #: src/lib/common/actions.ts:229
-#: src/lib/preferences/actions/actionDialog.ts:533
+#: src/lib/preferences/actions/actionDialog.ts:534
 msgid "Rgb"
 msgstr "Rgb"
 
 #: src/lib/common/actions.ts:230
-#: src/lib/preferences/actions/actionDialog.ts:534
+#: src/lib/preferences/actions/actionDialog.ts:535
 msgid "Hex"
 msgstr "Hex"
 
 #: src/lib/common/actions.ts:231
-#: src/lib/preferences/actions/actionDialog.ts:535
+#: src/lib/preferences/actions/actionDialog.ts:536
 msgid "Hsl"
 msgstr "Hsl"
 
 #: src/lib/common/actions.ts:238
-#: src/lib/preferences/actions/actionDialog.ts:542
+#: src/lib/preferences/actions/actionDialog.ts:543
 msgid "Oklch"
 msgstr "Oklch"
 
 #: src/lib/common/actions.ts:244
-#: src/lib/preferences/actions/actionDialog.ts:257
+#: src/lib/preferences/actions/actionDialog.ts:258
 msgid "QR Code"
 msgstr "二维码"
 
@@ -125,8 +125,8 @@ msgstr "已复制颜色"
 #: src/lib/preferences/general/feedbackSettings.ts:259
 #: src/lib/preferences/general/feedbackSettings.ts:308
 #: src/lib/preferences/shortcuts/itemShortcuts.ts:39
-#: src/lib/ui/components/editDialog.ts:220
-#: src/lib/ui/components/editDialog.ts:247
+#: src/lib/ui/components/editDialog.ts:221
+#: src/lib/ui/components/editDialog.ts:248
 msgid "None"
 msgstr "无"
 
@@ -137,60 +137,60 @@ msgid "Default Actions"
 msgstr "默认动作"
 
 #: src/lib/preferences/actions/actionDefaults.ts:132
-#: src/lib/preferences/actions/actionDialog.ts:175
-#: src/lib/preferences/actions/actionDialog.ts:364
+#: src/lib/preferences/actions/actionDialog.ts:176
+#: src/lib/preferences/actions/actionDialog.ts:365
 #: src/lib/preferences/customization/items/fileItemCustomization.ts:69
 #: src/lib/ui/items/textItem.ts:24
 msgid "Text"
 msgstr "文本"
 
 #: src/lib/preferences/actions/actionDefaults.ts:136
-#: src/lib/preferences/actions/actionDialog.ts:176
-#: src/lib/preferences/actions/actionDialog.ts:367
+#: src/lib/preferences/actions/actionDialog.ts:177
+#: src/lib/preferences/actions/actionDialog.ts:368
 #: src/lib/ui/items/codeItem.ts:23
 msgid "Code"
 msgstr "代码"
 
 #: src/lib/preferences/actions/actionDefaults.ts:140
-#: src/lib/preferences/actions/actionDialog.ts:177
-#: src/lib/preferences/actions/actionDialog.ts:370
+#: src/lib/preferences/actions/actionDialog.ts:178
+#: src/lib/preferences/actions/actionDialog.ts:371
 #: src/lib/preferences/customization/items/fileItemCustomization.ts:79
 #: src/lib/ui/items/imageItem.ts:38
 msgid "Image"
 msgstr "图片"
 
 #: src/lib/preferences/actions/actionDefaults.ts:144
-#: src/lib/preferences/actions/actionDialog.ts:178
-#: src/lib/preferences/actions/actionDialog.ts:373
+#: src/lib/preferences/actions/actionDialog.ts:179
+#: src/lib/preferences/actions/actionDialog.ts:374
 #: src/lib/ui/items/fileItem.ts:52
 msgid "File"
 msgstr "文件"
 
 #: src/lib/preferences/actions/actionDefaults.ts:148
-#: src/lib/preferences/actions/actionDialog.ts:179
-#: src/lib/preferences/actions/actionDialog.ts:376
+#: src/lib/preferences/actions/actionDialog.ts:180
+#: src/lib/preferences/actions/actionDialog.ts:377
 #: src/lib/ui/items/filesItem.ts:140
 msgid "Files"
 msgstr "多文件"
 
 #: src/lib/preferences/actions/actionDefaults.ts:152
-#: src/lib/preferences/actions/actionDialog.ts:180
-#: src/lib/preferences/actions/actionDialog.ts:379
+#: src/lib/preferences/actions/actionDialog.ts:181
+#: src/lib/preferences/actions/actionDialog.ts:380
 #: src/lib/preferences/customization/items/linkItemCustomization.ts:45
 #: src/lib/ui/items/linkItem.ts:308
 msgid "Link"
 msgstr "链接"
 
 #: src/lib/preferences/actions/actionDefaults.ts:158
-#: src/lib/preferences/actions/actionDialog.ts:181
-#: src/lib/preferences/actions/actionDialog.ts:382
+#: src/lib/preferences/actions/actionDialog.ts:182
+#: src/lib/preferences/actions/actionDialog.ts:383
 msgid "Character"
 msgstr "字符"
 
 #: src/lib/preferences/actions/actionDefaults.ts:165
-#: src/lib/preferences/actions/actionDialog.ts:182
-#: src/lib/preferences/actions/actionDialog.ts:257
-#: src/lib/preferences/actions/actionDialog.ts:385
+#: src/lib/preferences/actions/actionDialog.ts:183
+#: src/lib/preferences/actions/actionDialog.ts:258
+#: src/lib/preferences/actions/actionDialog.ts:386
 #: src/lib/ui/items/colorItem.ts:71
 msgid "Color"
 msgstr "颜色"
@@ -207,47 +207,47 @@ msgstr "类型"
 msgid "Select which types are allowed"
 msgstr "选择哪些类型被允许"
 
-#: src/lib/preferences/actions/actionDialog.ts:234
+#: src/lib/preferences/actions/actionDialog.ts:235
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:34
-#: src/lib/preferences/actions/actionsGroup.ts:33
+#: src/lib/preferences/actions/actionsGroup.ts:34
 #: src/lib/preferences/actions/actionsPage.ts:21
 #: src/lib/preferences/actions/actionsPage.ts:34
 #: src/lib/preferences/customization/items/exclusions.ts:90
-#: src/lib/preferences/dependencies/dependencies.ts:224
-#: src/lib/preferences/general/appExclusionSettings.ts:171
-#: src/lib/preferences/shortcuts/shortcutRow.ts:131
-#: src/lib/ui/components/editDialog.ts:309 src/lib/ui/indicator.ts:47
+#: src/lib/preferences/dependencies/dependencies.ts:225
+#: src/lib/preferences/general/appExclusionSettings.ts:176
+#: src/lib/preferences/shortcuts/shortcutRow.ts:136
+#: src/lib/ui/components/editDialog.ts:310 src/lib/ui/indicator.ts:53
 msgid "Cancel"
 msgstr "取消"
 
-#: src/lib/preferences/actions/actionDialog.ts:256
+#: src/lib/preferences/actions/actionDialog.ts:257
 msgid "Kind"
 msgstr "类型"
 
-#: src/lib/preferences/actions/actionDialog.ts:257
-#: src/lib/preferences/actions/actionDialog.ts:401
+#: src/lib/preferences/actions/actionDialog.ts:258
+#: src/lib/preferences/actions/actionDialog.ts:402
 msgid "Command"
 msgstr "命令"
 
-#: src/lib/preferences/actions/actionDialog.ts:347
+#: src/lib/preferences/actions/actionDialog.ts:348
 msgid ""
 "The regular expression does not use any flags for matching. Leaving this "
 "empty will match everything."
 msgstr "该正则表达式不使用任何标志进行匹配。留空将匹配所有内容。"
 
-#: src/lib/preferences/actions/actionDialog.ts:361
+#: src/lib/preferences/actions/actionDialog.ts:362
 msgid "Type"
 msgstr "类型"
 
-#: src/lib/preferences/actions/actionDialog.ts:362
+#: src/lib/preferences/actions/actionDialog.ts:363
 msgid "Example"
 msgstr "示例"
 
-#: src/lib/preferences/actions/actionDialog.ts:393
+#: src/lib/preferences/actions/actionDialog.ts:394
 msgid "Regular Expression"
 msgstr "正则表达式"
 
-#: src/lib/preferences/actions/actionDialog.ts:406
+#: src/lib/preferences/actions/actionDialog.ts:407
 msgid ""
 "Clipboard content will be provided via stdin. Capture groups of the regular "
 "expression will be passed as positional parameters $1, $2, $3, ..."
@@ -255,108 +255,108 @@ msgstr ""
 "剪贴板内容将通过 stdin 提供。正则表达式的捕获组将作为位置参数 $1, $2, "
 "$3, ... 进行传递。"
 
-#: src/lib/preferences/actions/actionDialog.ts:441
-#: src/lib/preferences/actions/actionDialog.ts:523
-#: src/lib/preferences/actions/actionDialog.ts:611
+#: src/lib/preferences/actions/actionDialog.ts:442
+#: src/lib/preferences/actions/actionDialog.ts:524
+#: src/lib/preferences/actions/actionDialog.ts:612
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:47
 msgid "Name"
 msgstr "名称"
 
-#: src/lib/preferences/actions/actionDialog.ts:459
-#: src/lib/preferences/actions/actionDialog.ts:550
+#: src/lib/preferences/actions/actionDialog.ts:460
+#: src/lib/preferences/actions/actionDialog.ts:551
 msgid "Output"
 msgstr "输出"
 
-#: src/lib/preferences/actions/actionDialog.ts:460
-#: src/lib/preferences/actions/actionDialog.ts:551
+#: src/lib/preferences/actions/actionDialog.ts:461
+#: src/lib/preferences/actions/actionDialog.ts:552
 msgid "Select how to handle the output"
 msgstr "选择如何处理输出"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
-#: src/lib/preferences/actions/actionDialog.ts:552
+#: src/lib/preferences/actions/actionDialog.ts:462
+#: src/lib/preferences/actions/actionDialog.ts:553
 #: src/lib/ui/components/qrCodeDialog.ts:154
 msgid "Copy"
 msgstr "复制"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
+#: src/lib/preferences/actions/actionDialog.ts:462
 msgid "Ignore"
 msgstr "忽略"
 
-#: src/lib/preferences/actions/actionDialog.ts:461
-#: src/lib/preferences/actions/actionDialog.ts:552
+#: src/lib/preferences/actions/actionDialog.ts:462
+#: src/lib/preferences/actions/actionDialog.ts:553
 msgid "Paste"
 msgstr "粘贴"
 
-#: src/lib/preferences/actions/actionDialog.ts:466
-#: src/lib/preferences/actions/actionDialog.ts:557
-#: src/lib/preferences/actions/actionDialog.ts:621
+#: src/lib/preferences/actions/actionDialog.ts:467
+#: src/lib/preferences/actions/actionDialog.ts:558
+#: src/lib/preferences/actions/actionDialog.ts:622
 msgid "Shortcut"
 msgstr "快捷键"
 
-#: src/lib/preferences/actions/actionDialog.ts:530
+#: src/lib/preferences/actions/actionDialog.ts:531
 msgid "Color Space"
 msgstr "颜色空间"
 
-#: src/lib/preferences/actions/actionDialog.ts:531
+#: src/lib/preferences/actions/actionDialog.ts:532
 msgid "Select which color space to convert to"
 msgstr "选择转换为何种颜色空间"
 
-#: src/lib/preferences/actions/actionDialog.ts:536
+#: src/lib/preferences/actions/actionDialog.ts:537
 msgid "Hwb"
 msgstr "Hwb"
 
-#: src/lib/preferences/actions/actionDialog.ts:537
+#: src/lib/preferences/actions/actionDialog.ts:538
 msgid "Linear Rgb"
 msgstr "线性 Rgb"
 
-#: src/lib/preferences/actions/actionDialog.ts:538
+#: src/lib/preferences/actions/actionDialog.ts:539
 msgid "Xyz"
 msgstr "Xyz"
 
-#: src/lib/preferences/actions/actionDialog.ts:539
+#: src/lib/preferences/actions/actionDialog.ts:540
 msgid "Lab"
 msgstr "Lab"
 
-#: src/lib/preferences/actions/actionDialog.ts:540
+#: src/lib/preferences/actions/actionDialog.ts:541
 msgid "Lch"
 msgstr "Lch"
 
-#: src/lib/preferences/actions/actionDialog.ts:541
+#: src/lib/preferences/actions/actionDialog.ts:542
 msgid "Oklab"
 msgstr "Oklab"
 
-#: src/lib/preferences/actions/actionDialog.ts:655
+#: src/lib/preferences/actions/actionDialog.ts:656
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:73
-#: src/lib/preferences/actions/actionsGroup.ts:550
+#: src/lib/preferences/actions/actionsGroup.ts:556
 #: src/lib/preferences/customization/items/exclusions.ts:92
-#: src/lib/preferences/general/appExclusionSettings.ts:173
+#: src/lib/preferences/general/appExclusionSettings.ts:178
 msgid "Add"
 msgstr "添加"
 
-#: src/lib/preferences/actions/actionDialog.ts:655
-#: src/lib/preferences/actions/actionsGroup.ts:100
-#: src/lib/preferences/actions/actionsGroup.ts:568
+#: src/lib/preferences/actions/actionDialog.ts:656
+#: src/lib/preferences/actions/actionsGroup.ts:105
+#: src/lib/preferences/actions/actionsGroup.ts:574
 msgid "Add Action"
 msgstr "增加动作"
 
-#: src/lib/preferences/actions/actionDialog.ts:662
+#: src/lib/preferences/actions/actionDialog.ts:663
 msgid "Edit Action"
 msgstr "编辑动作"
 
-#: src/lib/preferences/actions/actionDialog.ts:662
-#: src/lib/ui/components/editDialog.ts:316
+#: src/lib/preferences/actions/actionDialog.ts:663
+#: src/lib/ui/components/editDialog.ts:317
 msgid "Save"
 msgstr "保存"
 
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:73
-#: src/lib/preferences/actions/actionsGroup.ts:569
+#: src/lib/preferences/actions/actionsGroup.ts:575
 msgid "Add Submenu"
 msgstr "添加子菜单"
 
 #: src/lib/preferences/actions/actionSubMenuDialog.ts:80
-#: src/lib/preferences/actions/actionsGroup.ts:125
-#: src/lib/preferences/actions/actionsGroup.ts:423
-#: src/lib/ui/components/clipboardItemMenu.ts:94
+#: src/lib/preferences/actions/actionsGroup.ts:130
+#: src/lib/preferences/actions/actionsGroup.ts:429
+#: src/lib/ui/components/clipboardItemMenu.ts:95
 msgid "Edit"
 msgstr "编辑"
 
@@ -364,30 +364,30 @@ msgstr "编辑"
 msgid "Edit Submenu"
 msgstr "编辑子菜单"
 
-#: src/lib/preferences/actions/actionsGroup.ts:34
-#: src/lib/preferences/actions/actionsGroup.ts:126
-#: src/lib/preferences/actions/actionsGroup.ts:424
+#: src/lib/preferences/actions/actionsGroup.ts:35
+#: src/lib/preferences/actions/actionsGroup.ts:131
+#: src/lib/preferences/actions/actionsGroup.ts:430
 msgid "Delete"
 msgstr "删除"
 
-#: src/lib/preferences/actions/actionsGroup.ts:91
-#: src/lib/preferences/actions/actionsGroup.ts:529
+#: src/lib/preferences/actions/actionsGroup.ts:96
+#: src/lib/preferences/actions/actionsGroup.ts:535
 msgid "No Actions"
 msgstr "无动作"
 
-#: src/lib/preferences/actions/actionsGroup.ts:180
+#: src/lib/preferences/actions/actionsGroup.ts:185
 msgid "Delete Submenu?"
 msgstr "删除子菜单吗？"
 
-#: src/lib/preferences/actions/actionsGroup.ts:181
+#: src/lib/preferences/actions/actionsGroup.ts:186
 msgid "Deleting the submenu will delete all actions in the submenu"
 msgstr "删除子菜单将删除该子菜单下的所有动作"
 
-#: src/lib/preferences/actions/actionsGroup.ts:446
+#: src/lib/preferences/actions/actionsGroup.ts:452
 msgid "Delete Action?"
 msgstr "删除动作？"
 
-#: src/lib/preferences/actions/actionsGroup.ts:518
+#: src/lib/preferences/actions/actionsGroup.ts:524
 #: src/lib/preferences/actions/actionsPage.ts:57
 msgid "Actions"
 msgstr "动作"
@@ -791,7 +791,7 @@ msgstr "预览已显示"
 msgid "Preview Hidden"
 msgstr "预览已隐藏"
 
-#: src/lib/preferences/customization/items/exclusions.ts:291
+#: src/lib/preferences/customization/items/exclusions.ts:293
 msgid "No Exclusion Patterns"
 msgstr "无排除模式"
 
@@ -1111,12 +1111,12 @@ msgstr "搜索框颜色"
 msgid "Set the background color of the search bar"
 msgstr "设置搜索栏的背景颜色"
 
-#: src/lib/preferences/dependencies/dependencies.ts:153
-#: src/lib/preferences/dependencies/dependencies.ts:440
+#: src/lib/preferences/dependencies/dependencies.ts:154
+#: src/lib/preferences/dependencies/dependencies.ts:445
 msgid "Libgda Not Installed"
 msgstr "Libgda 未安装"
 
-#: src/lib/preferences/dependencies/dependencies.ts:155
+#: src/lib/preferences/dependencies/dependencies.ts:156
 msgid ""
 "Libgda is required to store clipboard history between sessions. Install "
 "either libgda 5.0 or 6.0 with SQLite support to use this feature. After "
@@ -1125,48 +1125,48 @@ msgstr ""
 "跨会话存储剪贴板历史记录需要 libgda。请安装支持 SQLite 的 libgda 5.0 或 6.0 "
 "以使用此功能。安装 libgda 后，您需要注销或重启系统。"
 
-#: src/lib/preferences/dependencies/dependencies.ts:159
+#: src/lib/preferences/dependencies/dependencies.ts:160
 msgid "Install Libgda"
 msgstr "安装 Libgda"
 
-#: src/lib/preferences/dependencies/dependencies.ts:172
-#: src/lib/preferences/dependencies/dependencies.ts:442
+#: src/lib/preferences/dependencies/dependencies.ts:173
+#: src/lib/preferences/dependencies/dependencies.ts:447
 msgid "Highlight.js Not Installed"
 msgstr "Highlight.js 未安装"
 
-#: src/lib/preferences/dependencies/dependencies.ts:173
+#: src/lib/preferences/dependencies/dependencies.ts:174
 msgid "Highlight.js is required to display syntax highlighted code."
 msgstr "需要 Highlight.js 来显示代码语法高亮。"
 
-#: src/lib/preferences/dependencies/dependencies.ts:177
+#: src/lib/preferences/dependencies/dependencies.ts:178
 msgid "Manual Installation"
 msgstr "手动安装"
 
-#: src/lib/preferences/dependencies/dependencies.ts:191
+#: src/lib/preferences/dependencies/dependencies.ts:192
 msgid ""
 "You can manually install highlight.js by downloading highlight.min.js from "
 "\"Url\" to \"Install Location\"."
 msgstr ""
 "您可以从“网址”下载 highlight.min.js 到“安装位置”来手动安装 highlight.js。"
 
-#: src/lib/preferences/dependencies/dependencies.ts:208
+#: src/lib/preferences/dependencies/dependencies.ts:209
 msgid "Url"
 msgstr "网址"
 
-#: src/lib/preferences/dependencies/dependencies.ts:217
+#: src/lib/preferences/dependencies/dependencies.ts:218
 msgid "Install Location"
 msgstr "安装位置"
 
-#: src/lib/preferences/dependencies/dependencies.ts:226
+#: src/lib/preferences/dependencies/dependencies.ts:227
 msgid "Install"
 msgstr "安装"
 
-#: src/lib/preferences/dependencies/dependencies.ts:355
-#: src/lib/preferences/dependencies/dependencies.ts:441
+#: src/lib/preferences/dependencies/dependencies.ts:360
+#: src/lib/preferences/dependencies/dependencies.ts:446
 msgid "GSound Not Installed"
 msgstr "GSound 未安装"
 
-#: src/lib/preferences/dependencies/dependencies.ts:357
+#: src/lib/preferences/dependencies/dependencies.ts:362
 msgid ""
 "GSound is required to play sound effects. Install GSound to use this "
 "feature. After installing GSound you will need to log out or restart your "
@@ -1175,102 +1175,102 @@ msgstr ""
 "播放音效需要安装 GSound。请安装 GSound 以使用此功能。安装完成后，您需要注销或"
 "重启系统。"
 
-#: src/lib/preferences/dependencies/dependencies.ts:360
+#: src/lib/preferences/dependencies/dependencies.ts:365
 msgid "Install GSound"
 msgstr "安装 GSound"
 
-#: src/lib/preferences/dependencies/dependencies.ts:373
+#: src/lib/preferences/dependencies/dependencies.ts:378
 msgid "Starting Highlight.js Download"
 msgstr "开始下载 Highlight.js"
 
-#: src/lib/preferences/dependencies/dependencies.ts:393
+#: src/lib/preferences/dependencies/dependencies.ts:398
 msgid "Error Installing Highlight.js"
 msgstr "安装 Highlight.js 时出错"
 
-#: src/lib/preferences/dependencies/dependencies.ts:393
+#: src/lib/preferences/dependencies/dependencies.ts:398
 msgid "Successfully Installed Highlight.js"
 msgstr "安装 Highlight.js 成功"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:240
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:245
 #, javascript-format
 msgid "Successfully Installed %s"
 msgstr "已成功安装 %s"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:241
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:246
 #, javascript-format
 msgid "Error Installing %s"
 msgstr "安装 %s 时出错"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:261
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:266
 #, javascript-format
 msgid "Successfully Uninstalled %s"
 msgstr "卸载 %s 成功"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:262
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:267
 #, javascript-format
 msgid "Error Uninstalling %s"
 msgstr "卸载 %s 出错"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:288
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:385
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:293
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:390
 msgid "Manage Highlight.js"
 msgstr "管理 Highlight.js"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:300
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:305
 msgid "Languages"
 msgstr "语言"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:321
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:326
 #: src/lib/preferences/shortcuts/searchShortcuts.ts:51
 msgid "Search"
 msgstr "搜索"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:378
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:383
 msgid "Dependencies"
 msgstr "依赖项"
 
-#: src/lib/preferences/dependencies/dependenciesSettings.ts:386
+#: src/lib/preferences/dependencies/dependenciesSettings.ts:391
 msgid "Manage the Highlight.js installation"
 msgstr "管理 Highlight.js 的安装"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:40
+#: src/lib/preferences/general/appExclusionSettings.ts:45
 msgid "Search apps"
 msgstr "搜索应用"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:75
+#: src/lib/preferences/general/appExclusionSettings.ts:80
 msgid "No Apps Found"
 msgstr "未找到应用"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:167
+#: src/lib/preferences/general/appExclusionSettings.ts:172
 msgid "Add App Exclusion"
 msgstr "添加应用排除项"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:168
+#: src/lib/preferences/general/appExclusionSettings.ts:173
 msgid "Enter the WM Class of the application you want to exclude:"
 msgstr "输入您想排除的应用程序的 WM Class："
 
-#: src/lib/preferences/general/appExclusionSettings.ts:182
+#: src/lib/preferences/general/appExclusionSettings.ts:187
 msgid "WM Class"
 msgstr "WM Class"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:258
+#: src/lib/preferences/general/appExclusionSettings.ts:263
 msgid "No Exclusions"
 msgstr "无排除项"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:293
-#: src/lib/preferences/general/appExclusionSettings.ts:304
+#: src/lib/preferences/general/appExclusionSettings.ts:298
+#: src/lib/preferences/general/appExclusionSettings.ts:309
 msgid "App Exclusions"
 msgstr "排除的应用"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:317
+#: src/lib/preferences/general/appExclusionSettings.ts:322
 msgid "Exclusions"
 msgstr "排除"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:323
+#: src/lib/preferences/general/appExclusionSettings.ts:328
 msgid "Manage App Exclusions"
 msgstr "管理排除的应用"
 
-#: src/lib/preferences/general/appExclusionSettings.ts:324
+#: src/lib/preferences/general/appExclusionSettings.ts:329
 msgid "Manage apps that will be excluded from clipboard history"
 msgstr "管理将被排除，不记录剪贴板历史的应用"
 
@@ -1455,55 +1455,55 @@ msgstr ""
 msgid "JSON"
 msgstr ""
 
-#: src/lib/preferences/general/historySettings.ts:99
+#: src/lib/preferences/general/historySettings.ts:103
 msgid "Database"
 msgstr ""
 
-#: src/lib/preferences/general/historySettings.ts:100
+#: src/lib/preferences/general/historySettings.ts:104
 msgid "Select which database type to use for storing your clipboard"
 msgstr ""
 
-#: src/lib/preferences/general/historySettings.ts:125
+#: src/lib/preferences/general/historySettings.ts:129
 msgid "Database Location"
 msgstr "数据库位置"
 
-#: src/lib/preferences/general/historySettings.ts:133
+#: src/lib/preferences/general/historySettings.ts:137
 msgid "Clipboard History"
 msgstr "剪贴板历史"
 
-#: src/lib/preferences/general/historySettings.ts:135
+#: src/lib/preferences/general/historySettings.ts:139
 msgid ""
 "Choose what to do with your clipboard history when you restart, log out, or "
 "shut down your system"
 msgstr "选择系统重启、注销或关机时对剪贴板历史记录的操作"
 
-#: src/lib/preferences/general/historySettings.ts:137
-#: src/lib/ui/clipboardDialog.ts:131 src/lib/ui/clipboardDialog.ts:239
-#: src/lib/ui/indicator.ts:54
+#: src/lib/preferences/general/historySettings.ts:141
+#: src/lib/ui/clipboardDialog.ts:137 src/lib/ui/clipboardDialog.ts:245
+#: src/lib/ui/indicator.ts:60
 msgid "Clear"
 msgstr "清除"
 
-#: src/lib/preferences/general/historySettings.ts:137
+#: src/lib/preferences/general/historySettings.ts:141
 msgid "Keep All"
 msgstr "保留全部"
 
-#: src/lib/preferences/general/historySettings.ts:137
+#: src/lib/preferences/general/historySettings.ts:141
 msgid "Keep Pinned/Tagged"
 msgstr "保留已固定/有标签项"
 
-#: src/lib/preferences/general/historySettings.ts:143
+#: src/lib/preferences/general/historySettings.ts:147
 msgid "History Length"
 msgstr "历史记录长度"
 
-#: src/lib/preferences/general/historySettings.ts:144
+#: src/lib/preferences/general/historySettings.ts:148
 msgid "Select how many items to keep in the clipboard history"
 msgstr "选择剪贴板历史记录的保留条数"
 
-#: src/lib/preferences/general/historySettings.ts:150
+#: src/lib/preferences/general/historySettings.ts:154
 msgid "History Time Limit"
 msgstr "历史记录时长限制"
 
-#: src/lib/preferences/general/historySettings.ts:152
+#: src/lib/preferences/general/historySettings.ts:156
 msgid ""
 "Select how many minutes to keep items in the clipboard history. Set to 0 to "
 "disable the time limit"
@@ -1703,15 +1703,15 @@ msgstr "循环项目类型"
 msgid "Cycle Item Tag"
 msgstr "循环项目标签"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:78
+#: src/lib/preferences/shortcuts/shortcutRow.ts:83
 msgid "Set Shortcut"
 msgstr "设置快捷键"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:126
+#: src/lib/preferences/shortcuts/shortcutRow.ts:131
 msgid "Disable Shortcut"
 msgstr "禁用快捷键"
 
-#: src/lib/preferences/shortcuts/shortcutRow.ts:219
+#: src/lib/preferences/shortcuts/shortcutRow.ts:224
 msgid "Disabled"
 msgstr "已禁用"
 
@@ -1756,7 +1756,7 @@ msgstr "文件丢失"
 msgid "Error"
 msgstr "错误"
 
-#: src/lib/ui/components/editDialog.ts:272
+#: src/lib/ui/components/editDialog.ts:273
 msgid "Edit Clipboard Item"
 msgstr "编辑剪贴板项目"
 
@@ -1764,31 +1764,31 @@ msgstr "编辑剪贴板项目"
 msgid "Close"
 msgstr "关闭"
 
-#: src/lib/ui/indicator.ts:38
+#: src/lib/ui/indicator.ts:44
 msgid "Clear Clipboard History?"
 msgstr "要清除剪贴板历史记录吗？"
 
-#: src/lib/ui/indicator.ts:39
+#: src/lib/ui/indicator.ts:45
 msgid "Are you sure you want to clear your clipboard history?"
 msgstr "您确定要清除剪贴板历史记录吗？"
 
-#: src/lib/ui/indicator.ts:43
+#: src/lib/ui/indicator.ts:49
 msgid "Clear Pinned/Tagged Items"
 msgstr "清除已固定/已标记的项目"
 
-#: src/lib/ui/indicator.ts:102
+#: src/lib/ui/indicator.ts:113
 msgid "Incognito Mode"
 msgstr "隐私模式"
 
-#: src/lib/ui/indicator.ts:105
+#: src/lib/ui/indicator.ts:116
 msgid "Clear History"
 msgstr "清理历史"
 
-#: src/lib/ui/indicator.ts:106
+#: src/lib/ui/indicator.ts:117
 msgid "Settings"
 msgstr "设置"
 
-#: src/lib/ui/indicator.ts:195
+#: src/lib/ui/indicator.ts:206
 #, javascript-format
 msgid "%d File"
 msgid_plural "%d Files"
@@ -1826,43 +1826,43 @@ msgstr "剪贴板是空的"
 msgid "No Items Found"
 msgstr "未找到项目"
 
-#: src/lib/ui/searchEntry.ts:164
+#: src/lib/ui/searchEntry.ts:165
 msgid "__All"
 msgstr "全部(_A)"
 
-#: src/lib/ui/searchEntry.ts:168
+#: src/lib/ui/searchEntry.ts:169
 msgid "__Text"
 msgstr "文本(_T)"
 
-#: src/lib/ui/searchEntry.ts:169
+#: src/lib/ui/searchEntry.ts:170
 msgid "__Code"
 msgstr "代码(_C)"
 
-#: src/lib/ui/searchEntry.ts:170
+#: src/lib/ui/searchEntry.ts:171
 msgid "__Image"
 msgstr "图片(_I)"
 
-#: src/lib/ui/searchEntry.ts:171
+#: src/lib/ui/searchEntry.ts:172
 msgid "__File"
 msgstr "文件(_F)"
 
-#: src/lib/ui/searchEntry.ts:172
+#: src/lib/ui/searchEntry.ts:173
 msgid "File__s"
 msgstr "文件(_S)"
 
-#: src/lib/ui/searchEntry.ts:173
+#: src/lib/ui/searchEntry.ts:174
 msgid "__Link"
 msgstr "链接(_L)"
 
-#: src/lib/ui/searchEntry.ts:174
+#: src/lib/ui/searchEntry.ts:175
 msgid "C__haracter"
 msgstr "字符(_H)"
 
-#: src/lib/ui/searchEntry.ts:175
+#: src/lib/ui/searchEntry.ts:176
 msgid "Colo__r"
 msgstr "颜色(_R)"
 
-#: src/lib/ui/searchEntry.ts:290
+#: src/lib/ui/searchEntry.ts:295
 msgid "Type to search"
 msgstr "输入以搜索"
 

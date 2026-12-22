@@ -242,13 +242,15 @@ export class ExclusionsGroup extends Adw.PreferencesGroup {
 		glob: boolean,
 		params?: Partial<Adw.PreferencesGroup.ConstructorProps>,
 	) {
+		const addButton = new Gtk.Button({
+			icon_name: Icon.Add,
+			valign: Gtk.Align.CENTER,
+			css_classes: ['flat'],
+		});
+
 		super({
 			...params,
-			header_suffix: new Gtk.Button({
-				icon_name: Icon.Add,
-				valign: Gtk.Align.CENTER,
-				css_classes: ['flat'],
-			}),
+			header_suffix: addButton,
 		});
 
 		const addFileExclusionPatternDialog = new AddExclusionPatternDialog(
@@ -265,7 +267,7 @@ export class ExclusionsGroup extends Adw.PreferencesGroup {
 			}
 		});
 
-		this.header_suffix!.connect('clicked', () => {
+		addButton.connect('clicked', () => {
 			addFileExclusionPatternDialog.present(window);
 		});
 

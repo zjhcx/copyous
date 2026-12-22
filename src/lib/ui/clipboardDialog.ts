@@ -16,10 +16,11 @@ import { EasingParamsWithProperties } from '@girs/gnome-shell/extensions/global'
 import type CopyousExtension from '../../extension.js';
 import { ItemType } from '../common/constants.js';
 import { registerClass } from '../common/gjs.js';
+import type { SignalMethods } from '../common/gjs.js';
 import { Icon, loadIcon } from '../common/icons.js';
 import { OpenClipboardDialogBehavior } from '../common/settings.js';
 import { ClipboardEntry } from '../database/database.js';
-import { VERSION } from '../misc/compatibility.js';
+import { VERSION, openPopupMenu, shouldReduceMotion } from '../misc/compatibility.js';
 import { Shortcut } from '../misc/shortcuts.js';
 import { ClipboardScrollView } from './clipboardScrollView.js';
 import { ClipboardItemMenu } from './components/clipboardItemMenu.js';
@@ -75,16 +76,21 @@ class IncognitoButton extends St.Button {
 	}
 }
 
+const ClipboardDialogControlsSignals = {
+	'open-settings': {},
+	'clear-history': {},
+} as const;
+
 @registerClass({
 	Properties: {
 		'header-visible': GObject.ParamSpec.boolean('header-visible', null, null, GObject.ParamFlags.READABLE, true),
 	},
-	Signals: {
-		'open-settings': {},
-		'clear-history': {},
-	},
+	Signals: ClipboardDialogControlsSignals,
 })
 class ClipboardDialogHeader extends St.Widget {
+	declare connect: SignalMethods<this, typeof ClipboardDialogControlsSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ClipboardDialogControlsSignals>['emit'];
+
 	private readonly _headerLayout: CollapsibleHeaderLayout;
 	private readonly _headerBox: CenterBox;
 	private readonly _settingsButton: St.Button;
@@ -171,7 +177,7 @@ class ClipboardDialogHeader extends St.Widget {
 		}
 
 		const value = Number(show);
-		if (animate) {
+		if (animate && !shouldReduceMotion()) {
 			this.ease_property('@layout.expansion', value, {
 				mode: Clutter.AnimationMode.EASE_OUT_QUAD,
 				duration: 200,
@@ -204,12 +210,12 @@ class ClipboardDialogHeader extends St.Widget {
 }
 
 @registerClass({
-	Signals: {
-		'open-settings': {},
-		'clear-history': {},
-	},
+	Signals: ClipboardDialogControlsSignals,
 })
 class ClipboardDialogFooter extends St.BoxLayout {
+	declare connect: SignalMethods<this, typeof ClipboardDialogControlsSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ClipboardDialogControlsSignals>['emit'];
+
 	constructor(ext: CopyousExtension) {
 		super({
 			style_class: 'dialog-footer',
@@ -246,17 +252,21 @@ class ClipboardDialogFooter extends St.BoxLayout {
 	}
 }
 
+const ClipboardDialogSignals = {
+	'copy': { param_types: [GObject.TYPE_JSOBJECT as unknown as GObject.GType<ClipboardEntry>] },
+	'paste': { param_types: [GObject.TYPE_JSOBJECT as unknown as GObject.GType<ClipboardEntry>] },
+	'clear-history': { param_types: [GObject.TYPE_INT] },
+} as const;
+
 @registerClass({
 	Properties: {
 		opened: GObject.ParamSpec.boolean('opened', null, null, GObject.ParamFlags.READABLE, false),
 	},
-	Signals: {
-		'copy': { param_types: [GObject.TYPE_JSOBJECT] },
-		'paste': { param_types: [GObject.TYPE_JSOBJECT] },
-		'clear-history': { param_types: [GObject.TYPE_INT] },
-	},
+	Signals: ClipboardDialogSignals,
 })
 export class ClipboardDialog extends Clutter.Actor {
+	declare connect: SignalMethods<this, typeof ClipboardDialogSignals>['connect'];
+	declare emit: SignalMethods<this, typeof ClipboardDialogSignals>['emit'];
 	private _grab: Clutter.Grab | null = null;
 	private _open: boolean = false;
 	private _closing: boolean = false;
@@ -450,30 +460,35 @@ export class ClipboardDialog extends Clutter.Actor {
 		this._dialog.opacity = 0;
 		this.show();
 
-		const horizontal = this._orientation === Clutter.Orientation.HORIZONTAL;
-		if (horizontal && this._dialog.y_align === Clutter.ActorAlign.START) {
-			this._dialog.translation_y = -6;
-			this._dialog.set_pivot_point(0.5, 0);
-		} else if (horizontal && this._dialog.y_align === Clutter.ActorAlign.END) {
-			this._dialog.translation_y = 6;
-			this._dialog.set_pivot_point(0.5, 1);
-		} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.START) {
-			this._dialog.translation_x = -6;
-			this._dialog.set_pivot_point(0, 0.5);
-		} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.END) {
-			this._dialog.translation_x = 6;
-			this._dialog.set_pivot_point(1, 0.5);
-		} else {
-			this._dialog.translation_y = -6;
-			this._dialog.set_pivot_point(0.5, 0);
+		const useMotion = !shouldReduceMotion();
+		if (useMotion) {
+			const horizontal = this._orientation === Clutter.Orientation.HORIZONTAL;
+			if (horizontal && this._dialog.y_align === Clutter.ActorAlign.START) {
+				this._dialog.translation_y = -6;
+				this._dialog.set_pivot_point(0.5, 0);
+			} else if (horizontal && this._dialog.y_align === Clutter.ActorAlign.END) {
+				this._dialog.translation_y = 6;
+				this._dialog.set_pivot_point(0.5, 1);
+			} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.START) {
+				this._dialog.translation_x = -6;
+				this._dialog.set_pivot_point(0, 0.5);
+			} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.END) {
+				this._dialog.translation_x = 6;
+				this._dialog.set_pivot_point(1, 0.5);
+			} else {
+				this._dialog.translation_y = -6;
+				this._dialog.set_pivot_point(0.5, 0);
+			}
 		}
 
 		let mode = Clutter.AnimationMode.LINEAR;
 		if (VERSION >= 49) {
 			// Gnome 49 and above uses different animation
 			mode = Clutter.AnimationMode.EASE_OUT_QUAD;
-			this._dialog.scale_x = 0.96;
-			this._dialog.scale_y = 0.96;
+			if (useMotion) {
+				this._dialog.scale_x = 0.96;
+				this._dialog.scale_y = 0.96;
+			}
 		}
 
 		this.opened = true;
@@ -498,32 +513,35 @@ export class ClipboardDialog extends Clutter.Actor {
 		this._updateCursor = true;
 		this._clipboardItemMenu.close();
 
+		const useMotion = !shouldReduceMotion();
 		let mode = Clutter.AnimationMode.LINEAR;
 		let easeArgs: Partial<EasingParamsWithProperties> = {};
 		if (VERSION >= 49) {
 			// Gnome 49 and above uses different animation
 			mode = Clutter.AnimationMode.EASE_OUT_QUAD;
-			easeArgs = {
-				scaleX: 0.96,
-				scaleY: 0.96,
-			};
+			if (useMotion) {
+				easeArgs = {
+					scaleX: 0.96,
+					scaleY: 0.96,
+				};
 
-			const horizontal = this._orientation === Clutter.Orientation.HORIZONTAL;
-			if (horizontal && this._dialog.y_align === Clutter.ActorAlign.START) {
-				easeArgs.translationY = -6;
-				this._dialog.set_pivot_point(0.5, 0);
-			} else if (horizontal && this._dialog.y_align === Clutter.ActorAlign.END) {
-				easeArgs.translationY = 6;
-				this._dialog.set_pivot_point(0.5, 1);
-			} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.START) {
-				easeArgs.translationX = -6;
-				this._dialog.set_pivot_point(0, 0.5);
-			} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.END) {
-				easeArgs.translationX = 6;
-				this._dialog.set_pivot_point(1, 0.5);
-			} else {
-				easeArgs.translationY = -6;
-				this._dialog.set_pivot_point(0.5, 0);
+				const horizontal = this._orientation === Clutter.Orientation.HORIZONTAL;
+				if (horizontal && this._dialog.y_align === Clutter.ActorAlign.START) {
+					easeArgs.translationY = -6;
+					this._dialog.set_pivot_point(0.5, 0);
+				} else if (horizontal && this._dialog.y_align === Clutter.ActorAlign.END) {
+					easeArgs.translationY = 6;
+					this._dialog.set_pivot_point(0.5, 1);
+				} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.START) {
+					easeArgs.translationX = -6;
+					this._dialog.set_pivot_point(0, 0.5);
+				} else if (!horizontal && this._dialog.x_align === Clutter.ActorAlign.END) {
+					easeArgs.translationX = 6;
+					this._dialog.set_pivot_point(1, 0.5);
+				} else {
+					easeArgs.translationY = -6;
+					this._dialog.set_pivot_point(0.5, 0);
+				}
 			}
 		}
 
@@ -601,7 +619,7 @@ export class ClipboardDialog extends Clutter.Actor {
 
 				Main.layoutManager.setDummyCursorGeometry(x, y, w, h);
 				this._clipboardItemMenu.entry = entry;
-				this._clipboardItemMenu.open(BoxPointer.PopupAnimation.SLIDE);
+				openPopupMenu(this._clipboardItemMenu, BoxPointer.PopupAnimation.SLIDE);
 			},
 			this,
 		);
